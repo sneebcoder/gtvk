@@ -225,3 +225,9 @@ Each recall question is the lesson's own check question; "remembered" = right on
 - `stories.js` loads after the content files and swaps each lesson's video beats; games and checks are unchanged.
 - New in the scene player: `pre` (a sound and a move before the line, e.g. a crash or a knock), `act` (hop, shake, spit, wiggle on one item), and `parent` (the end card for grown-ups). New sounds: knock, crash, munch, boing, giggle, splash, hiccup, tick, chime, burp. New character: Chintu (`{ char: 'chintu' }`).
 - Hindi is written in Devanagari and English words in Latin script inside one line; Neeta reads that as natural Hinglish. Captions are romanised; `roman.js` now ignores the Hindi full stop when looking words up.
+
+## Shareable link (Vercel)
+- Live: https://gyantv-kids.vercel.app (Activity Lab: https://gyantv-kids.vercel.app/lab). Vercel project `gyantv-kids` (team sneebcoders-projects).
+- `app/deploy/` is the static site: `index.html` (= dist/gyantv-kids.html), `lab.html`, `img/`, `voice/`, `vercel.json`.
+- To update: `python3 tools/build_app.py`, copy `dist/gyantv-kids.html` → `deploy/index.html`, `dist/lab.html` → `deploy/lab.html`, and `dist/img`, `dist/voice` → `deploy/`, then from `app/deploy`: `npx vercel deploy --prod --yes`.
+- GitHub repo (not yet pushed or connected): https://github.com/sneeghdha-ctrl/gtvk.
