@@ -1,0 +1,20 @@
+# Local tools and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vercel/
+.claude/settings.local.json
+
+# Big local media (competitor screen recordings and their processed audio/clips)
+recordings/
+research/processed/
+research/deck-clips/
+
+# Rebuilt by tools/build_app.py / tools/gen_voice.py
+app/dist/
+app/voice-cache/
+
+# Secrets
+.env*
+*.env

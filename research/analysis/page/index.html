@@ -1,0 +1,532 @@
+<title>Seekho Jr Content Audit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a school-copy notebook — ruled header with a red margin line, then a single reading column
+   that widens for the age chart and the format cards. */
+:root {
+  --paper: #f7f8fb;
+  --sheet: #ffffff;
+  --ink: #1b2233;
+  --ink-soft: #566079;
+  --rule: #d9e1f2;
+  --margin: #e0576b;
+  --accent: #2346a0;
+  --accent-soft: #e6ecfa;
+  --good: #1f7a4d;   --good-bg: #e3f4ea;
+  --warn: #9a6400;   --warn-bg: #fbf0d6;
+  --bad: #b3263b;    --bad-bg: #fbe4e7;
+  --band: rgba(35, 70, 160, 0.10);
+  --font-display: "Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #12161f; --sheet: #191e2a; --ink: #e7eaf2; --ink-soft: #9aa3b8; --rule: #2a3245;
+    --margin: #ef7487; --accent: #8fa9f0; --accent-soft: #222c45;
+    --good: #6fd19c; --good-bg: #173326; --warn: #f0c063; --warn-bg: #352a12; --bad: #f28b9a; --bad-bg: #3a1a20;
+    --band: rgba(143, 169, 240, 0.13);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #12161f; --sheet: #191e2a; --ink: #e7eaf2; --ink-soft: #9aa3b8; --rule: #2a3245;
+  --margin: #ef7487; --accent: #8fa9f0; --accent-soft: #222c45;
+  --good: #6fd19c; --good-bg: #173326; --warn: #f0c063; --warn-bg: #352a12; --bad: #f28b9a; --bad-bg: #3a1a20;
+  --band: rgba(143, 169, 240, 0.13);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  background: var(--paper); color: var(--ink);
+  font: 400 16px/1.6 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+.wrap {
+  max-width: 1040px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.prose { max-width: 68ch; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; line-height: 1.15; margin: 0; }
+h2 { font-size: clamp(1.45rem, 3vw, 1.85rem); font-weight: 700; }
+h3 { font-size: 1.1rem; font-weight: 700; }
+p { margin: 0; }
+.mono, time { font-family: var(--font-mono); font-size: 0.82em; font-variant-numeric: tabular-nums; }
+a { color: var(--accent); }
+
+/* ---------- Header: ruled notebook page ---------- */
+header.sheet {
+  background:
+    linear-gradient(to right, transparent calc(max(16px, env(safe-area-inset-left, 0px)) + 28px), var(--margin) calc(max(16px, env(safe-area-inset-left, 0px)) + 28px), var(--margin) calc(max(16px, env(safe-area-inset-left, 0px)) + 30px), transparent calc(max(16px, env(safe-area-inset-left, 0px)) + 30px)),
+    repeating-linear-gradient(to bottom, transparent 0 31px, var(--rule) 31px 32px),
+    var(--sheet);
+  border-bottom: 1px solid var(--rule);
+}
+header .wrap { padding-block: 40px 36px; display: grid; gap: 18px; }
+header .inner { padding-left: 46px; display: grid; gap: 18px; }
+.eyebrow { font: 500 0.78rem/1.3 var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+h1 { font-size: clamp(2rem, 6vw, 3.4rem); font-weight: 700; letter-spacing: -0.01em; max-width: 18ch; }
+.lede { font-size: 1.12rem; color: var(--ink-soft); max-width: 60ch; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 0.9rem; color: var(--ink-soft); }
+.facts b { color: var(--ink); font-weight: 600; }
+
+main .wrap { display: grid; gap: 64px; padding-block: 48px 72px; }
+section { display: grid; gap: 22px; }
+.section-head { display: grid; gap: 8px; }
+.section-head p { color: var(--ink-soft); max-width: 68ch; }
+
+/* ---------- Headline findings ---------- */
+.findings { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; counter-reset: f; }
+.findings li {
+  display: grid; grid-template-columns: 2.2rem 1fr; gap: 4px 14px; align-items: baseline;
+  padding: 16px 0; border-top: 1px solid var(--rule); counter-increment: f;
+}
+.findings li::before {
+  content: counter(f); font: 700 1.35rem/1 var(--font-display); color: var(--margin);
+}
+.findings strong { font-weight: 600; }
+.findings p { grid-column: 2; color: var(--ink-soft); max-width: 70ch; }
+
+/* ---------- Chips ---------- */
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;
+  font: 600 0.78rem/1 var(--font-body); padding: 6px 10px; border-radius: 999px;
+}
+.chip::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.chip.good { color: var(--good); background: var(--good-bg); }
+.chip.warn { color: var(--warn); background: var(--warn-bg); }
+.chip.bad  { color: var(--bad);  background: var(--bad-bg); }
+
+/* ---------- Promise scorecard ---------- */
+.scorecard { display: grid; gap: 0; border-top: 2px solid var(--ink); }
+.promise {
+  display: grid; grid-template-columns: minmax(0, 15rem) 9rem minmax(0, 1fr); gap: 8px 24px;
+  padding: 18px 0; border-bottom: 1px solid var(--rule); align-items: start;
+}
+.promise h3 { font-size: 1.15rem; }
+.promise .when { display: block; font: 400 0.8rem/1.4 var(--font-mono); color: var(--ink-soft); margin-top: 4px; }
+.promise p { color: var(--ink-soft); }
+@media (max-width: 720px) {
+  .promise { grid-template-columns: 1fr; }
+}
+
+/* ---------- Claim vs fine print ---------- */
+.versus {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 28px; align-items: center;
+  background: var(--sheet); border: 1px solid var(--rule); border-radius: 14px; padding: 26px;
+}
+.versus .quotes { display: grid; gap: 14px; }
+.versus blockquote {
+  margin: 0; font: 500 1.25rem/1.35 var(--font-display); padding-left: 14px; border-left: 3px solid var(--margin);
+}
+.versus cite { display: block; font: 400 0.8rem/1.4 var(--font-mono); color: var(--ink-soft); font-style: normal; margin-top: 4px; }
+.versus .fine { font-size: 0.95rem; color: var(--ink-soft); max-width: 52ch; }
+.versus .fine em { color: var(--ink); font-style: normal; font-weight: 600; }
+@media (max-width: 640px) { .versus { grid-template-columns: 1fr; justify-items: start; } }
+
+/* ---------- Phone frames ---------- */
+figure.phone { margin: 0; display: grid; gap: 8px; width: 168px; max-width: 100%; }
+figure.phone img {
+  width: 100%; aspect-ratio: 9 / 20; object-fit: cover; object-position: top;
+  border-radius: 14px; border: 1px solid var(--rule); display: block; background: var(--rule);
+}
+figure.phone figcaption { font-size: 0.78rem; line-height: 1.35; color: var(--ink-soft); }
+figure.phone figcaption time { color: var(--accent); }
+
+/* ---------- Age-fit chart ---------- */
+.agechart { background: var(--sheet); border: 1px solid var(--rule); border-radius: 14px; padding: 20px 20px 16px; }
+.agechart-scroll { overflow-x: auto; }
+.agegrid { min-width: 640px; display: grid; grid-template-columns: 15rem 1fr; }
+.agegrid .axis, .agegrid .row { display: contents; }
+.agegrid .label { padding: 7px 14px 7px 0; font-size: 0.88rem; line-height: 1.3; border-top: 1px solid var(--rule); }
+.agegrid .label time { display: block; color: var(--ink-soft); font-size: 0.72rem; }
+.track { position: relative; border-top: 1px solid var(--rule); min-height: 44px; }
+.track .bandzone { position: absolute; top: 0; bottom: 0; background: var(--band); }
+.track .bar {
+  position: absolute; top: 50%; height: 12px; transform: translateY(-50%); border-radius: 6px;
+}
+.track .bar.good { background: var(--good); }
+.track .bar.warn { background: var(--warn); }
+.track .bar.bad  { background: var(--bad); }
+.track .tick { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--rule); }
+.axis .label { border-top: 0; font: 500 0.72rem/1.2 var(--font-mono); color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.06em; align-self: end; }
+.axis .track { border-top: 0; min-height: 30px; }
+.axis .num { position: absolute; bottom: 4px; transform: translateX(-50%); font: 500 0.75rem/1 var(--font-mono); color: var(--ink-soft); }
+.axis .bandlabel { position: absolute; top: 0; transform: translateX(-50%); font: 600 0.7rem/1 var(--font-body); color: var(--accent); white-space: nowrap; }
+.legend { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 14px; font-size: 0.82rem; color: var(--ink-soft); align-items: center; }
+.legend .sw { display: inline-block; width: 18px; height: 8px; border-radius: 4px; vertical-align: middle; margin-right: 6px; }
+.callout { font-size: 0.98rem; max-width: 70ch; }
+.callout b { font-weight: 600; }
+
+/* ---------- Teaching formats ---------- */
+.formats { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); }
+.format {
+  background: var(--sheet); border: 1px solid var(--rule); border-radius: 14px; padding: 20px;
+  display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 18px; align-items: start;
+}
+.format figure.phone { width: 132px; }
+.format .body { display: grid; gap: 10px; min-width: 0; }
+.format .kind { font: 500 0.72rem/1.3 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); }
+.format dl { margin: 0; display: grid; gap: 8px; font-size: 0.92rem; }
+.format dt { font-weight: 600; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.format dt.plus { color: var(--good); }
+.format dt.minus { color: var(--bad); }
+.format dd { margin: 0; color: var(--ink-soft); }
+.format q { font-style: italic; quotes: "“" "”"; }
+@media (max-width: 460px) {
+  .format { grid-template-columns: 1fr; }
+}
+
+/* ---------- Safety table ---------- */
+.table-scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 0.93rem; }
+th, td { text-align: left; padding: 12px 14px 12px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font: 600 0.75rem/1.3 var(--font-body); text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-soft); border-bottom: 2px solid var(--ink); }
+td:first-child { font-weight: 600; width: 13rem; }
+td.status { width: 8rem; }
+
+.strip { display: flex; gap: 16px; overflow-x: auto; padding-bottom: 6px; }
+.strip figure.phone { flex: 0 0 150px; }
+
+/* ---------- Implications ---------- */
+.moves { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); border-top: 2px solid var(--ink); }
+.moves li { padding: 18px 20px 18px 0; border-bottom: 1px solid var(--rule); display: grid; gap: 6px; }
+.moves h3 { font-size: 1.05rem; }
+.moves p { color: var(--ink-soft); font-size: 0.94rem; }
+
+.method { font-size: 0.92rem; color: var(--ink-soft); display: grid; gap: 10px; max-width: 72ch; }
+.method ul { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
+footer { border-top: 1px solid var(--rule); }
+footer .wrap { padding-block: 22px 32px; font-size: 0.82rem; color: var(--ink-soft); }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 560px) {
+  header .inner { padding-left: 34px; }
+}
+</style>
+
+<header class="sheet">
+  <div class="wrap">
+    <div class="inner">
+      <span class="eyebrow">GyanTV Kids · competitor content audit · session 1</span>
+      <h1>What Seekho Jr actually teaches a 5–7-year-old</h1>
+      <p class="lede">One 27-minute session on the paid app, with the age band set to 5–7. Every screen and every spoken line was checked against two questions: is this right for the age, and would it help the child learn?</p>
+      <div class="facts">
+        <span><b>Profile</b> 5–7 years</span>
+        <span><b>Recorded</b> 20 Nov 2026, Android, app v1.0.41</span>
+        <span><b>Plan</b> jr PLUS, monthly autopay</span>
+        <span><b>Evidence</b> 1,282 frames + timed Hindi/English transcript</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <section aria-labelledby="h-findings">
+      <div class="section-head">
+        <h2 id="h-findings">The short version</h2>
+      </div>
+      <ol class="findings">
+        <li><strong>Choosing “5–7” changes nothing.</strong>
+          <p>The home screen, library and games are the same as browsing with no profile. One sitting offers tracing the number 1 (pre-school), the 7 times table and division (Class 2–3), the Mahabharata, and evaporation (Class 4–5).</p></li>
+        <li><strong>The videos teach, and nothing checks what was learned.</strong>
+          <p>No video ends with a question. The practice games aren't linked to any video. A child can watch “Table of 7” and the app has no idea whether they learned it.</p></li>
+        <li><strong>The practice games are pitched below the age band.</strong>
+          <p>All five games (tracing capital letters, “which word starts with A”, three-letter words, counting to about 4, a picture quiz) suit a 3–5-year-old. They are English only, while the videos are Hindi or Hinglish.</p></li>
+        <li><strong>The “less reels” app plays videos in a reels feed.</strong>
+          <p>Vertical swipe to the next episode, comment and bookmark icons, a mini-player that follows you around. In this session most videos were swiped away within a minute.</p></li>
+        <li><strong>The app's own fine print contradicts its ads.</strong>
+          <p>A disclaimer inside a maths video says Seekho Junior promises no guaranteed results. The ads promise “B and D fixed in a week” and “40 to 90+ marks in three months”.</p></li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="h-claim">
+      <div class="section-head">
+        <h2 id="h-claim">The ad promises results; the app disclaims them</h2>
+      </div>
+      <div class="versus">
+        <div class="quotes">
+          <blockquote>“B aur D ka confusion bhi khatam.”<cite>Seekho Jr ad, clip sj-2 in the landscape deck</cite></blockquote>
+          <blockquote>“40 to 90+ marks in three months.”<cite>Seekho Jr ad, Meta, 27 Oct 2026</cite></blockquote>
+          <p class="fine">Inside the app, before the video <em>Number Hopscotch</em> (Back to School with Kushu), a full-screen card says Seekho Junior <em>“kisi bhi guaranteed results ka promise nahi karta”</em> and that outcomes depend on individual effort and other factors. It reads as written for adults; a 5-year-old can't read it.</p>
+        </div>
+        <figure class="phone">
+          <img src="img/f00936.jpg" alt="Full-screen disclaimer card in Hinglish saying Seekho Junior promises no guaranteed results">
+          <figcaption><time>15:37</time> Disclaimer shown inside a maths video</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-promises">
+      <div class="section-head">
+        <h2 id="h-promises">The five promises against the content</h2>
+        <p>These are the five promises from the competitor ad analysis. For each, the question is whether anything in the app could deliver it.</p>
+      </div>
+      <div class="scorecard">
+        <div class="promise">
+          <div><h3>The right thing on the phone</h3><span class="when">ads: immediately</span></div>
+          <div><span class="chip warn">Partly</span></div>
+          <p>No ads in the content and mostly harmless, but it runs as a reels-style feed, has no time limit, puts zombies and ghosts in maths videos, and ignores the age the parent picked.</p>
+        </div>
+        <div class="promise">
+          <div><h3>Learning is fun</h3><span class="when">ads: not stated</span></div>
+          <div><span class="chip good">Mostly</span></div>
+          <p>Bright animation, songs, stories and characters. This is what the app does best. The fun comes from watching, though, not from the child doing anything.</p>
+        </div>
+        <div class="promise">
+          <div><h3>A visible new skill</h3><span class="when">ads: a week to a month</span></div>
+          <div><span class="chip bad">Not supported</span></div>
+          <p>No ordered path, no check after any video, practice below the age band, and nothing the parent can see. The app's own disclaimer says results aren't guaranteed.</p>
+        </div>
+        <div class="promise">
+          <div><h3>School gets easier</h3><span class="when">ads: not stated</span></div>
+          <div><span class="chip warn">Partly</span></div>
+          <p>Many school topics are covered (place value, adding and subtracting, tables) but out of order and level, never practiced, and the games are English-only for Hindi-medium children.</p>
+        </div>
+        <div class="promise">
+          <div><h3>Topper, without tuition</h3><span class="when">ads: three months</span></div>
+          <div><span class="chip bad">Not supported</span></div>
+          <p>Nothing measures mastery or moves the child up a level. The “no guaranteed results” disclaimer contradicts this promise directly.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-age">
+      <div class="section-head">
+        <h2 id="h-age">Is it right for a 5–7-year-old?</h2>
+        <p>Each item the session reached, placed at the age it actually suits. The shaded column is the band the parent chose. Ages 5–7 is roughly UKG to Class 2: numbers to 100, add and subtract within 20 then two-digit, multiplication as repeated addition, phonics, reading simple sentences.</p>
+      </div>
+      <div class="agechart">
+        <div class="agechart-scroll">
+          <div class="agegrid" id="agegrid" role="img" aria-label="Chart of 21 content items by the age they suit, compared with the chosen 5 to 7 band. About half fall outside the band."></div>
+        </div>
+        <div class="legend">
+          <span><span class="sw" style="background:var(--good)"></span>Fits 5–7</span>
+          <span><span class="sw" style="background:var(--warn)"></span>Edge of the band, or a concern beyond level</span>
+          <span><span class="sw" style="background:var(--bad)"></span>Outside the band</span>
+          <span><span class="sw" style="background:var(--band);border:1px solid var(--rule)"></span>Chosen band</span>
+        </div>
+      </div>
+      <p class="callout"><b>About half of what the session reached is outside the band, in both directions.</b> The library isn't ordered for learning either. Numbers are spread across four overlapping series (Counting Seekho 26 episodes, Counting Basics 58, Counting Fun Club 111, Back to School with Kushu), 41–50 and 21–30 are each taught twice, and episodes are listed by release date, not in the order a child should learn them.</p>
+    </section>
+
+    <section aria-labelledby="h-formats">
+      <div class="section-head">
+        <h2 id="h-formats">How the videos teach</h2>
+        <p>Six formats come up again and again. The best moments show the content team can explain things well. What's missing every time is a moment where the child does something and the app checks it.</p>
+      </div>
+      <div class="formats">
+
+        <article class="format">
+          <figure class="phone"><img src="img/f00278.jpg" alt="Counting video showing 20 objects grouped beside a chalkboard"><figcaption><time>04:38</time> 21–30 Counting</figcaption></figure>
+          <div class="body">
+            <span class="kind">Presenter on camera</span>
+            <h3>Counting Seekho, Learning Numbers</h3>
+            <dl>
+              <dt class="plus">Works</dt>
+              <dd>Clear stroke instructions, and real place value: <q>20 elephants aur 1 elephant milakar banta hai 21</q> (20 elephants and 1 elephant make 21). The best moment of the session.</dd>
+              <dt class="minus">Misses</dt>
+              <dd>Says <q>pencil uthao, copy kholo</q> (pick up a pencil, open your copy), then never waits or checks. 41–50 spends about 45 s on warm-up before any numbers.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="format">
+          <figure class="phone"><img src="img/f00376.jpg" alt="Animated children under the text 7 × 5 = 35"><figcaption><time>06:16</time> Learning Table of 7</figcaption></figure>
+          <div class="body">
+            <span class="kind">Chanted tables</span>
+            <h3>Table of 3, 7 and 10</h3>
+            <dl>
+              <dt class="plus">Works</dt>
+              <dd>Catchy, with movement for the 10 times table (march, jump).</dd>
+              <dt class="minus">Misses</dt>
+              <dd>Pure rote, with rhymes that mean nothing: <q>Seven sevens are forty-nine, hello guys, we are fine</q>. No groups or arrays, so the child never sees why. Above the band: NCERT introduces tables in Class 3.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="format">
+          <figure class="phone"><img src="img/f00616.jpg" alt="Girl holding two balloons with answer choices 2, 1 and 4 drawn in clouds"><figcaption><time>10:16</time> Minus Means Less</figcaption></figure>
+          <div class="body">
+            <span class="kind">Concrete objects</span>
+            <h3>Subtraction, addition, sharing</h3>
+            <dl>
+              <dt class="plus">Works</dt>
+              <dd>Objects first, then the number: <q>teen balloons the, ek ud gaya, ab kitne bache?</q> (three balloons, one flew away, how many are left?). The right way round for this age.</dd>
+              <dt class="minus">Misses</dt>
+              <dd><q>Batao batao</q> (tell me, tell me), then the answer about 3 seconds later. The answer choices are drawn into the video, so the child can't pick one.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="format">
+          <figure class="phone"><img src="img/f00904.jpg" alt="Cartoon monkey in a haunted house with a row of zombies"><figcaption><time>15:04</time> Subtraction Within 10</figcaption></figure>
+          <div class="body">
+            <span class="kind">Story adventure</span>
+            <h3>Pizza Shop, Toy Factory, Haunted House</h3>
+            <dl>
+              <dt class="plus">Works</dt>
+              <dd>Counting objects one by one on screen, and tens and ones: 10 teddies in a box plus 4 makes 14.</dd>
+              <dt class="minus">Misses</dt>
+              <dd>The sum is a few seconds inside a noisy plot, and the character answers instantly. Zombies, a ghost, monsters under the bed and <q>bhaago!</q> (run!) in a maths video for 5-year-olds.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="format">
+          <figure class="phone"><img src="img/f01028.jpg" alt="Two animated children and a monkey on a crystal mountain path"><figcaption><time>17:08</time> Spelling Sounds: Wake the Dragon</figcaption></figure>
+          <div class="body">
+            <span class="kind">Narrated stories</span>
+            <h3>Spelling quests, mythology, moral stories</h3>
+            <dl>
+              <dt class="plus">Works</dt>
+              <dd>Rich spoken Hindi, good listening practice.</dd>
+              <dt class="minus">Misses</dt>
+              <dd>“Spelling Sounds” spells with letter names (B-E-L-L), not sounds. Mythology uses vocabulary for age 8+ (vanvaas, divya dhanush, yuddh). Morals are abstract. Nothing checks understanding.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="format">
+          <figure class="phone"><img src="img/f01440.jpg" alt="Child under a blanket looking up at a gecko on the ceiling, with a rabbit"><figcaption><time>24:00</time> Chipkali Diwar Par Kaise Chalti?</figcaption></figure>
+          <div class="body">
+            <span class="kind">Curiosity science</span>
+            <h3>Gecko feet, cold after a bath</h3>
+            <dl>
+              <dt class="plus">Works</dt>
+              <dd>The strongest teaching design in the app: a real question, guesses tested (<q>gond hai? suction cup?</q>, is it glue? suction cups?), then the reveal. Set in everyday Indian homes.</dd>
+              <dt class="minus">Misses</dt>
+              <dd><q>Comment mein guess likho</q> (write your guess in the comments): it was made for YouTube, and a 6-year-old can't comment. The concepts sit at the top of the band.</dd>
+            </dl>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section aria-labelledby="h-practice">
+      <div class="section-head">
+        <h2 id="h-practice">The practice tab</h2>
+        <p>Five games: tracing, Sound Match (26 items), Build the Word (41), Math (20), Story Quiz (20). A wrong answer gets a gentle “Let's count again”, and each game has its own counter. That's the only progress tracking in the app.</p>
+      </div>
+      <div class="strip">
+        <figure class="phone"><img src="img/f00130.jpg" alt="Let's Practice menu with five activity tiles"><figcaption><time>02:10</time> Five games, none linked to a video</figcaption></figure>
+        <figure class="phone"><img src="img/f00176.jpg" alt="Story quiz: The cat is sleeping. What is the cat doing?"><figcaption><time>02:56</time> The answer is in the sentence just read aloud</figcaption></figure>
+        <figure class="phone"><img src="img/f00196.jpg" alt="Presenter in a full-screen vertical video player with comment and bookmark icons"><figcaption><time>03:16</time> Videos play in a vertical swipe feed</figcaption></figure>
+        <figure class="phone"><img src="img/f00008.jpg" alt="Age selection screen with 5–7 year selected"><figcaption><time>00:08</time> Age chosen: 5–7. Nothing changes afterwards</figcaption></figure>
+        <figure class="phone"><img src="img/f01610.jpg" alt="Parent gate asking for a four-digit birth year"><figcaption><time>26:50</time> Parent gate: four-digit birth year</figcaption></figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-safety">
+      <div class="section-head">
+        <h2 id="h-safety">Safety and calm</h2>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>What we checked</th><th>Status</th><th>What we saw</th></tr></thead>
+          <tbody>
+            <tr><td>Endless feed or autoplay</td><td class="status"><span class="chip bad">Present</span></td><td>Vertical swipe feed with comment and bookmark icons, next episode on swipe, a mini-player that stays on screen.</td></tr>
+            <tr><td>Prompts aimed at the user</td><td class="status"><span class="chip warn">Some</span></td><td>“Please give rating” banner on the home screen (00:35) and a notification permission prompt (00:20). Phone notifications from other apps still appear while the child watches (18:05).</td></tr>
+            <tr><td>Frightening content</td><td class="status"><span class="chip bad">Present</span></td><td>Zombies, a ghost and monster attacks in maths videos aimed at young children.</td></tr>
+            <tr><td>Parent gate</td><td class="status"><span class="chip warn">Weak</span></td><td>A four-digit birth year. Any child who knows a parent's birth year gets through.</td></tr>
+            <tr><td>Time limit or parent controls</td><td class="status"><span class="chip bad">None</span></td><td>The parent area holds only profile, subscription, autopay, help and policies.</td></tr>
+            <tr><td>Progress for the parent</td><td class="status"><span class="chip bad">None</span></td><td>No report. The only record is a “History” row of recently watched videos.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-moves">
+      <div class="section-head">
+        <h2 id="h-moves">What this means for GyanTV Kids</h2>
+        <p>Each gap above is something we can do differently, and a parent would notice it in the first week.</p>
+      </div>
+      <ul class="moves">
+        <li><h3>Make the age choice matter</h3><p>The age band decides what the child sees, starting with one ordered path per skill: 1–10, 11–20, tens and ones, 21–99, add and subtract within 20.</p></li>
+        <li><h3>Every video ends with the child doing something</h3><p>Two or three taps that check the one idea in the video, in the same language as the video.</p></li>
+        <li><h3>Give the child time to answer</h3><p>A real pause after “batao batao”, with answers the child can tap, instead of the answer three seconds later.</p></li>
+        <li><h3>Meaning before memorizing</h3><p>Groups and arrays before tables. Letter sounds before letter names.</p></li>
+        <li><h3>A calm player, not a feed</h3><p>One video at a time, a clear end, and a time limit the parent sets.</p></li>
+        <li><h3>Show the parent what changed</h3><p>“Your child can now build numbers up to 30 with tens and ones” is something a parent can check at dinner.</p></li>
+        <li><h3>Keep the curiosity-science format</h3><p>Question, guess, reveal, set in everyday Indian homes. It's the one format worth copying, without the “comment your guess”.</p></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="h-method">
+      <div class="section-head">
+        <h2 id="h-method">How this was done, and its limits</h2>
+      </div>
+      <div class="method">
+        <p>The screen recording (media audio only) was split into a frame every 2 seconds plus a frame at every screen change, and the audio was transcribed in Hindi mode with Whisper, all on a local machine. Frames and transcript were read side by side; times on this page are minutes:seconds into the recording.</p>
+        <ul>
+          <li>Most videos were watched for 10–60 seconds and then swiped away. Judgments about teaching come from the parts that played; a video could have a question at its end that this session didn't reach.</li>
+          <li>One profile, one session, no child present. Age-fit levels are approximate, based on NCERT foundational-stage expectations.</li>
+          <li>Next recordings: the same app on a 2–4 profile (does anything change?), 2–3 videos played to the end, a return on day 7, then BabyBillion on the same plan.</li>
+        </ul>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">GyanTV Kids research · Seekho Jr session 1 · recorded 20 Nov 2026</div>
+</footer>
+
+<script>
+(function () {
+  // [label, time, minAge, maxAge, status]  status: g = fits, w = edge/concern, b = outside
+  var items = [
+    ["Tracing A, B, 1 (game)", "01:50", 3, 4, "b"],
+    ["Sound Match: which word starts with A", "02:09", 3, 5, "w"],
+    ["Build the Word: ANT, BAT", "02:25", 5, 6, "g"],
+    ["Math game: count 2–4 objects", "02:40", 3, 4, "b"],
+    ["Story Quiz: answer in the sentence", "02:52", 4, 5, "b"],
+    ["Write numbers 1–10", "03:44", 3, 5, "b"],
+    ["21–30 with 20 + 1 elephants", "04:15", 5, 6, "g"],
+    ["Tables of 3, 7 and 10", "05:37", 7, 8.5, "w"],
+    ["Numbers 41–50 and number words", "07:15", 5, 7, "g"],
+    ["Subtraction within 5", "09:54", 5, 6, "g"],
+    ["Add With Me: 2 + 2", "10:37", 4, 5, "w"],
+    ["Divide and share: 4 ÷ 2", "11:20", 7, 8.5, "w"],
+    ["Pizza Shop addition: 2 + 5, 9 + 2", "12:11", 5, 6, "g"],
+    ["Tens and ones: 10 + 4 = 14", "13:45", 6, 7, "g"],
+    ["Haunted-house subtraction (scary theme)", "14:25", 5, 6, "w"],
+    ["Spelling with letter names: BELL", "16:50", 6, 7, "w"],
+    ["Mythology: Anasuya, Arjun's bow", "19:05", 8, 10.5, "b"],
+    ["Moral stories: abstract morals", "20:49", 6, 8.5, "w"],
+    ["Science: gecko feet, evaporation", "23:55", 7.5, 10.5, "w"],
+    ["Basic English: kitchen spices", "25:15", 4, 6, "g"],
+    ["Draw a butterfly", "24:55", 5, 7, "g"]
+  ];
+  var MIN = 3, MAX = 11;
+  function pct(a) { return ((a - MIN) / (MAX - MIN)) * 100; }
+  var cls = { g: "good", w: "warn", b: "bad" };
+  var grid = document.getElementById("agegrid");
+  var html = "";
+  // Axis row
+  html += '<div class="axis"><div class="label">Content · time</div><div class="track">';
+  html += '<div class="bandzone" style="left:' + pct(5) + '%;width:' + (pct(8) - pct(5)) + '%"></div>';
+  html += '<span class="bandlabel" style="left:' + pct(6.5) + '%">Chosen band 5–7</span>';
+  for (var a = MIN; a <= MAX; a++) {
+    html += '<span class="num" style="left:' + pct(a) + '%">' + a + (a === MAX ? "+" : "") + '</span>';
+  }
+  html += "</div></div>";
+  items.forEach(function (it) {
+    html += '<div class="row"><div class="label">' + it[0] + "<time>" + it[1] + "</time></div>";
+    html += '<div class="track"><div class="bandzone" style="left:' + pct(5) + '%;width:' + (pct(8) - pct(5)) + '%"></div>';
+    for (var t = MIN + 1; t < MAX; t++) html += '<span class="tick" style="left:' + pct(t) + '%"></span>';
+    html += '<div class="bar ' + cls[it[4]] + '" style="left:' + pct(it[2]) + '%;width:' + (pct(it[3] + 1) - pct(it[2])) + '%" title="Suits about age ' + it[2] + "–" + Math.floor(it[3]) + '"></div>';
+    html += "</div></div>";
+  });
+  grid.innerHTML = html;
+})();
+</script>

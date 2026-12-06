@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "gyantv-kids-app",
+      "runtimeExecutable": "/Users/sneeghdharoy/Documents/gyantv kids/.venv/bin/python",
+      "runtimeArgs": ["-u", "-m", "http.server", "5178", "--bind", "127.0.0.1", "--directory", "/Users/sneeghdharoy/Documents/gyantv kids/app"],
+      "port": 5178
+    }
+  ]
+}

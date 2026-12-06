@@ -1,0 +1,7126 @@
+{
+"Red और yellow": {
+"en": false,
+"rate": null
+},
+"Red": {
+"en": true,
+"rate": null
+},
+"और": {
+"en": false,
+"rate": null
+},
+"yellow": {
+"en": true,
+"rate": null
+},
+"तुमने सीखा: red और yellow!": {
+"en": false,
+"rate": null
+},
+"तुमने सीखा:": {
+"en": false,
+"rate": null
+},
+"red": {
+"en": true,
+"rate": null
+},
+"yellow!": {
+"en": true,
+"rate": null
+},
+"नमस्ते {naam}! मैं मिट्ठू, तुम्हारा दोस्त। आज हम रंगों का खेल खेलेंगे!": {
+"en": false,
+"rate": null
+},
+"यह रंग है red. red.": {
+"en": false,
+"rate": null
+},
+"यह रंग है": {
+"en": false,
+"rate": null
+},
+"red.": {
+"en": true,
+"rate": null
+},
+"यह रंग है yellow. yellow.": {
+"en": false,
+"rate": null
+},
+"yellow.": {
+"en": true,
+"rate": null
+},
+"Tomato, chilli, apple. सब red!": {
+"en": false,
+"rate": null
+},
+"Tomato, chilli, apple.": {
+"en": true,
+"rate": null
+},
+"सब": {
+"en": false,
+"rate": null
+},
+"red!": {
+"en": true,
+"rate": null
+},
+"Banana, flower, lemon. सब yellow!": {
+"en": false,
+"rate": null
+},
+"Banana, flower, lemon.": {
+"en": true,
+"rate": null
+},
+"गाने के साथ छुओ!": {
+"en": false,
+"rate": null
+},
+"Red वाला दिखाओ।": {
+"en": false,
+"rate": null
+},
+"वाला दिखाओ।": {
+"en": false,
+"rate": null
+},
+"टमाटर को red करो!": {
+"en": false,
+"rate": null
+},
+"टमाटर को": {
+"en": false,
+"rate": null
+},
+"करो!": {
+"en": false,
+"rate": null
+},
+"केले को yellow करो!": {
+"en": false,
+"rate": null
+},
+"केले को": {
+"en": false,
+"rate": null
+},
+"पतंग को red करो!": {
+"en": false,
+"rate": null
+},
+"पतंग को": {
+"en": false,
+"rate": null
+},
+"गुब्बारे को yellow करो!": {
+"en": false,
+"rate": null
+},
+"गुब्बारे को": {
+"en": false,
+"rate": null
+},
+"पेंट का खेल! रंग को उठाओ और चीज़ पर ले जाओ।": {
+"en": false,
+"rate": null
+},
+"सिर्फ़ red गुब्बारे फोड़ो!": {
+"en": false,
+"rate": null
+},
+"सिर्फ़": {
+"en": false,
+"rate": null
+},
+"गुब्बारे फोड़ो!": {
+"en": false,
+"rate": null
+},
+"वाह! तुम तो रंगों के उस्ताद हो!": {
+"en": false,
+"rate": null
+},
+"जासूस बनो! रसोई में सारी yellow चीज़ें ढूँढो!": {
+"en": false,
+"rate": null
+},
+"जासूस बनो! रसोई में सारी": {
+"en": false,
+"rate": null
+},
+"चीज़ें ढूँढो!": {
+"en": false,
+"rate": null
+},
+"Show me red.": {
+"en": true,
+"rate": null
+},
+"टोपी को yellow करो!": {
+"en": false,
+"rate": null
+},
+"टोपी को": {
+"en": false,
+"rate": null
+},
+"गाड़ी को red करो!": {
+"en": false,
+"rate": null
+},
+"गाड़ी को": {
+"en": false,
+"rate": null
+},
+"सिर्फ़ yellow गुब्बारे फोड़ो!": {
+"en": false,
+"rate": null
+},
+"Show me yellow.": {
+"en": true,
+"rate": null
+},
+"अब घर में ढूँढो: तीन red चीज़ें और तीन yellow चीज़ें! मम्मी-पापा के साथ मिलकर बोलो: red और yellow.": {
+"en": false,
+"rate": null
+},
+"अब घर में ढूँढो: तीन": {
+"en": false,
+"rate": null
+},
+"चीज़ें और तीन": {
+"en": false,
+"rate": null
+},
+"चीज़ें! मम्मी-पापा के साथ मिलकर बोलो:": {
+"en": false,
+"rate": null
+},
+"Blue और green": {
+"en": false,
+"rate": null
+},
+"Blue": {
+"en": true,
+"rate": null
+},
+"green": {
+"en": true,
+"rate": null
+},
+"तुमने सीखा: blue और green!": {
+"en": false,
+"rate": null
+},
+"blue": {
+"en": true,
+"rate": null
+},
+"green!": {
+"en": true,
+"rate": null
+},
+"यह रंग है blue. blue.": {
+"en": false,
+"rate": null
+},
+"blue.": {
+"en": true,
+"rate": null
+},
+"और देखो मुझे! मेरा रंग है green. green.": {
+"en": false,
+"rate": null
+},
+"और देखो मुझे! मेरा रंग है": {
+"en": false,
+"rate": null
+},
+"green.": {
+"en": true,
+"rate": null
+},
+"Water drop, cap, whale. सब blue!": {
+"en": false,
+"rate": null
+},
+"Water drop, cap, whale.": {
+"en": true,
+"rate": null
+},
+"blue!": {
+"en": true,
+"rate": null
+},
+"Cucumber, leaf, broccoli. सब green!": {
+"en": false,
+"rate": null
+},
+"Cucumber, leaf, broccoli.": {
+"en": true,
+"rate": null
+},
+"Blue वाला दिखाओ।": {
+"en": false,
+"rate": null
+},
+"जादू देखो! दो रंग मिलाकर नया रंग बनाते हैं।": {
+"en": false,
+"rate": null
+},
+"व्हेल को blue करो!": {
+"en": false,
+"rate": null
+},
+"व्हेल को": {
+"en": false,
+"rate": null
+},
+"खीरे को green करो!": {
+"en": false,
+"rate": null
+},
+"खीरे को": {
+"en": false,
+"rate": null
+},
+"छाते को blue करो!": {
+"en": false,
+"rate": null
+},
+"छाते को": {
+"en": false,
+"rate": null
+},
+"पतंग को green करो!": {
+"en": false,
+"rate": null
+},
+"वाह! अब तुम चार रंग जानते हो!": {
+"en": false,
+"rate": null
+},
+"सिर्फ़ green गुब्बारे फोड़ो!": {
+"en": false,
+"rate": null
+},
+"जासूस बनो! कमरे में सारी blue चीज़ें ढूँढो!": {
+"en": false,
+"rate": null
+},
+"जासूस बनो! कमरे में सारी": {
+"en": false,
+"rate": null
+},
+"Show me blue.": {
+"en": true,
+"rate": null
+},
+"शर्ट को green करो!": {
+"en": false,
+"rate": null
+},
+"शर्ट को": {
+"en": false,
+"rate": null
+},
+"सिर्फ़ blue गुब्बारे फोड़ो!": {
+"en": false,
+"rate": null
+},
+"Show me green.": {
+"en": true,
+"rate": null
+},
+"मम्मी-पापा के साथ बाहर देखो! Sky दिखाओ और बोलो blue. Leaf दिखाओ और बोलो green.": {
+"en": false,
+"rate": null
+},
+"मम्मी-पापा के साथ बाहर देखो!": {
+"en": false,
+"rate": null
+},
+"Sky": {
+"en": true,
+"rate": null
+},
+"दिखाओ और बोलो": {
+"en": false,
+"rate": null
+},
+"Leaf": {
+"en": true,
+"rate": null
+},
+"Black और white": {
+"en": false,
+"rate": null
+},
+"Black": {
+"en": true,
+"rate": null
+},
+"white": {
+"en": true,
+"rate": null
+},
+"यह रंग है black. black.": {
+"en": false,
+"rate": null
+},
+"black.": {
+"en": true,
+"rate": null
+},
+"Hat, ball, glasses. सब black!": {
+"en": false,
+"rate": null
+},
+"Hat, ball, glasses.": {
+"en": true,
+"rate": null
+},
+"black!": {
+"en": true,
+"rate": null
+},
+"यह रंग है white. white.": {
+"en": false,
+"rate": null
+},
+"white.": {
+"en": true,
+"rate": null
+},
+"Milk, cloud, egg. सब white!": {
+"en": false,
+"rate": null
+},
+"Milk, cloud, egg.": {
+"en": true,
+"rate": null
+},
+"white!": {
+"en": true,
+"rate": null
+},
+"White वाला दिखाओ।": {
+"en": false,
+"rate": null
+},
+"White": {
+"en": true,
+"rate": null
+},
+"बिल्ली को black करो!": {
+"en": false,
+"rate": null
+},
+"बिल्ली को": {
+"en": false,
+"rate": null
+},
+"black": {
+"en": true,
+"rate": null
+},
+"शर्ट को white करो!": {
+"en": false,
+"rate": null
+},
+"टोपी को black करो!": {
+"en": false,
+"rate": null
+},
+"पतंग को white करो!": {
+"en": false,
+"rate": null
+},
+"सिर्फ़ black गुब्बारे फोड़ो!": {
+"en": false,
+"rate": null
+},
+"वाह! छह रंग, सब तुम्हारे!": {
+"en": false,
+"rate": null
+},
+"हर रंग को उसकी चीज़ से मिलाओ। पहले बाईं तरफ़ छुओ, फिर दाईं तरफ़।": {
+"en": false,
+"rate": null
+},
+"हर चीज़ को उसके रंग की टोकरी में डालो।": {
+"en": false,
+"rate": null
+},
+"Show me black.": {
+"en": true,
+"rate": null
+},
+"छाते को white करो!": {
+"en": false,
+"rate": null
+},
+"गाड़ी को blue करो!": {
+"en": false,
+"rate": null
+},
+"सिर्फ़ white गुब्बारे फोड़ो!": {
+"en": false,
+"rate": null
+},
+"Show me white.": {
+"en": true,
+"rate": null
+},
+"कपड़े तह करते समय, मम्मी-पापा के साथ कपड़ों को रंग से अलग करो!": {
+"en": false,
+"rate": null
+},
+"यह है परी का परिवार। चलो सबसे मिलते हैं!": {
+"en": false,
+"rate": null
+},
+"यह हैं mother. mother.": {
+"en": false,
+"rate": null
+},
+"यह हैं": {
+"en": false,
+"rate": null
+},
+"mother.": {
+"en": true,
+"rate": null
+},
+"यह हैं father. father.": {
+"en": false,
+"rate": null
+},
+"father.": {
+"en": true,
+"rate": null
+},
+"यह हैं grandmother. grandmother.": {
+"en": false,
+"rate": null
+},
+"grandmother.": {
+"en": true,
+"rate": null
+},
+"यह हैं grandfather. grandfather.": {
+"en": false,
+"rate": null
+},
+"grandfather.": {
+"en": true,
+"rate": null
+},
+"यह हैं brother. brother.": {
+"en": false,
+"rate": null
+},
+"brother.": {
+"en": true,
+"rate": null
+},
+"यह हैं sister. sister.": {
+"en": false,
+"rate": null
+},
+"sister.": {
+"en": true,
+"rate": null
+},
+"परी कहती है: This is my mother.": {
+"en": false,
+"rate": null
+},
+"परी कहती है:": {
+"en": false,
+"rate": null
+},
+"This is my mother.": {
+"en": true,
+"rate": null
+},
+"Grandmother को दिखाओ।": {
+"en": false,
+"rate": null
+},
+"Grandmother": {
+"en": true,
+"rate": null
+},
+"को दिखाओ।": {
+"en": false,
+"rate": null
+},
+"फ़ोटो में mother को लगाओ!": {
+"en": false,
+"rate": null
+},
+"फ़ोटो में": {
+"en": false,
+"rate": null
+},
+"mother": {
+"en": true,
+"rate": null
+},
+"को लगाओ!": {
+"en": false,
+"rate": null
+},
+"फ़ोटो में father को लगाओ!": {
+"en": false,
+"rate": null
+},
+"father": {
+"en": true,
+"rate": null
+},
+"फ़ोटो में grandmother को लगाओ!": {
+"en": false,
+"rate": null
+},
+"grandmother": {
+"en": true,
+"rate": null
+},
+"फ़ोटो में grandfather को लगाओ!": {
+"en": false,
+"rate": null
+},
+"grandfather": {
+"en": true,
+"rate": null
+},
+"परी की दीवार पर फ़ोटो लगाते हैं! फ़ोटो उठाओ और खाली फ्रेम में ले जाओ।": {
+"en": false,
+"rate": null
+},
+"यह है परी का परिवार! Mother, father, grandmother, grandfather!": {
+"en": false,
+"rate": null
+},
+"यह है परी का परिवार!": {
+"en": false,
+"rate": null
+},
+"Mother, father, grandmother, grandfather!": {
+"en": true,
+"rate": null
+},
+"वाह! कितनी सुंदर दीवार!": {
+"en": false,
+"rate": null
+},
+"जासूस बनो! कमरे में brother और sister को ढूँढो!": {
+"en": false,
+"rate": null
+},
+"जासूस बनो! कमरे में": {
+"en": false,
+"rate": null
+},
+"brother": {
+"en": true,
+"rate": null
+},
+"sister": {
+"en": true,
+"rate": null
+},
+"को ढूँढो!": {
+"en": false,
+"rate": null
+},
+"बाईं तरफ़ का बटन छुओ, शब्द सुनो, फिर सही इंसान को छुओ।": {
+"en": false,
+"rate": null
+},
+"Show me the grandmother.": {
+"en": true,
+"rate": null
+},
+"फ़ोटो में sister को लगाओ!": {
+"en": false,
+"rate": null
+},
+"फ़ोटो में brother को लगाओ!": {
+"en": false,
+"rate": null
+},
+"Show me the mother.": {
+"en": true,
+"rate": null
+},
+"Show me the father.": {
+"en": true,
+"rate": null
+},
+"परिवार की फ़ोटो देखो। मम्मी-पापा बोलेंगे This is my mother, और तुम सही इंसान को छूना!": {
+"en": false,
+"rate": null
+},
+"परिवार की फ़ोटो देखो। मम्मी-पापा बोलेंगे": {
+"en": false,
+"rate": null
+},
+"This is my mother,": {
+"en": true,
+"rate": null
+},
+"और तुम सही इंसान को छूना!": {
+"en": false,
+"rate": null
+},
+"तुमने सीखे: eyes, ears, nose, mouth!": {
+"en": false,
+"rate": null
+},
+"तुमने सीखे:": {
+"en": false,
+"rate": null
+},
+"eyes, ears, nose, mouth!": {
+"en": true,
+"rate": null
+},
+"देखो! eyes. eyes.": {
+"en": false,
+"rate": null
+},
+"देखो!": {
+"en": false,
+"rate": null
+},
+"eyes.": {
+"en": true,
+"rate": null
+},
+"देखो! ears. ears.": {
+"en": false,
+"rate": null
+},
+"ears.": {
+"en": true,
+"rate": null
+},
+"देखो! nose. nose.": {
+"en": false,
+"rate": null
+},
+"nose.": {
+"en": true,
+"rate": null
+},
+"देखो! mouth. mouth.": {
+"en": false,
+"rate": null
+},
+"mouth.": {
+"en": true,
+"rate": null
+},
+"eyes": {
+"en": true,
+"rate": null
+},
+"ears": {
+"en": true,
+"rate": null
+},
+"nose": {
+"en": true,
+"rate": null
+},
+"mouth": {
+"en": true,
+"rate": null
+},
+"Show me the nose.": {
+"en": true,
+"rate": null
+},
+"Eyes लगाओ!": {
+"en": false,
+"rate": null
+},
+"Eyes": {
+"en": true,
+"rate": null
+},
+"लगाओ!": {
+"en": false,
+"rate": null
+},
+"Nose लगाओ!": {
+"en": false,
+"rate": null
+},
+"Nose": {
+"en": true,
+"rate": null
+},
+"Mouth लगाओ!": {
+"en": false,
+"rate": null
+},
+"Mouth": {
+"en": true,
+"rate": null
+},
+"Ears लगाओ!": {
+"en": false,
+"rate": null
+},
+"Ears": {
+"en": true,
+"rate": null
+},
+"चलो चेहरा बनाते हैं! हर चीज़ को उठाओ और चेहरे पर लगाओ।": {
+"en": false,
+"rate": null
+},
+"वाह! चेहरा बन गया! Eyes, nose, mouth, ears!": {
+"en": false,
+"rate": null
+},
+"वाह! चेहरा बन गया!": {
+"en": false,
+"rate": null
+},
+"Eyes, nose, mouth, ears!": {
+"en": true,
+"rate": null
+},
+"Touch your nose!": {
+"en": true,
+"rate": null
+},
+"Touch your eyes!": {
+"en": true,
+"rate": null
+},
+"Touch your ears!": {
+"en": true,
+"rate": null
+},
+"Touch your mouth!": {
+"en": true,
+"rate": null
+},
+"मिट्ठू बोला: यह है nose. मिट्ठू ने सही बोला?": {
+"en": false,
+"rate": null
+},
+"मिट्ठू बोला: यह है": {
+"en": false,
+"rate": null
+},
+"मिट्ठू ने सही बोला?": {
+"en": false,
+"rate": null
+},
+"हाँ! यह हैं ears.": {
+"en": false,
+"rate": null
+},
+"हाँ! यह हैं": {
+"en": false,
+"rate": null
+},
+"हर हिस्से को उसके काम से मिलाओ।": {
+"en": false,
+"rate": null
+},
+"Show me the mouth.": {
+"en": true,
+"rate": null
+},
+"Show me the ears.": {
+"en": true,
+"rate": null
+},
+"मम्मी-पापा के साथ खेलो: Touch your nose! वो बोलें, तुम छुओ। जल्दी-जल्दी!": {
+"en": false,
+"rate": null
+},
+"मम्मी-पापा के साथ खेलो:": {
+"en": false,
+"rate": null
+},
+"वो बोलें, तुम छुओ। जल्दी-जल्दी!": {
+"en": false,
+"rate": null
+},
+"मिलो नए नंबर से: two": {
+"en": false,
+"rate": null
+},
+"मिलो नए नंबर से:": {
+"en": false,
+"rate": null
+},
+"two": {
+"en": true,
+"rate": null
+},
+"तुम अब two जानते हो! देखते ही पहचानते हो, और उंगलियों पर दिखाते हो।": {
+"en": false,
+"rate": null
+},
+"तुम अब": {
+"en": false,
+"rate": null
+},
+"जानते हो! देखते ही पहचानते हो, और उंगलियों पर दिखाते हो।": {
+"en": false,
+"rate": null
+},
+"गिनती का गाना! हर एक को छुओ।": {
+"en": false,
+"rate": null
+},
+"one": {
+"en": true,
+"rate": null
+},
+"three": {
+"en": true,
+"rate": null
+},
+"four": {
+"en": true,
+"rate": null
+},
+"five": {
+"en": true,
+"rate": null
+},
+"नमस्ते {naam}! आज हम एक नंबर से मिलेंगे। देखो!": {
+"en": false,
+"rate": null
+},
+"यह है one mango।": {
+"en": false,
+"rate": null
+},
+"यह है": {
+"en": false,
+"rate": null
+},
+"mango": {
+"en": true,
+"rate": null
+},
+"।": {
+"en": false,
+"rate": null
+},
+"एक और आया! अब हैं two mangoes!": {
+"en": false,
+"rate": null
+},
+"एक और आया! अब हैं": {
+"en": false,
+"rate": null
+},
+"mangoes": {
+"en": true,
+"rate": null
+},
+"!": {
+"en": false,
+"rate": null
+},
+"उंगलियों पर: two। ऐसे: one, two. two!": {
+"en": false,
+"rate": null
+},
+"उंगलियों पर:": {
+"en": false,
+"rate": null
+},
+"। ऐसे:": {
+"en": false,
+"rate": null
+},
+"one, two.": {
+"en": true,
+"rate": null
+},
+"हमारी आँखें भी: two eyes!": {
+"en": false,
+"rate": null
+},
+"हमारी आँखें भी:": {
+"en": false,
+"rate": null
+},
+"eyes!": {
+"en": true,
+"rate": null
+},
+"और चप्पल भी: two slippers!": {
+"en": false,
+"rate": null
+},
+"और चप्पल भी:": {
+"en": false,
+"rate": null
+},
+"slippers!": {
+"en": true,
+"rate": null
+},
+"अब तुम बताओ: कहाँ हैं two bananas? उसे छुओ!": {
+"en": false,
+"rate": null
+},
+"अब तुम बताओ: कहाँ हैं": {
+"en": false,
+"rate": null
+},
+"bananas": {
+"en": true,
+"rate": null
+},
+"? उसे छुओ!": {
+"en": false,
+"rate": null
+},
+"शाबाश! two bananas!": {
+"en": false,
+"rate": null
+},
+"शाबाश!": {
+"en": false,
+"rate": null
+},
+"ध्यान से देखो। two मतलब एक और एक।": {
+"en": false,
+"rate": null
+},
+"ध्यान से देखो।": {
+"en": false,
+"rate": null
+},
+"मतलब एक और एक।": {
+"en": false,
+"rate": null
+},
+"याद रखो: इतने = two। two!": {
+"en": false,
+"rate": null
+},
+"याद रखो: इतने =": {
+"en": false,
+"rate": null
+},
+"two mangoes": {
+"en": true,
+"rate": null
+},
+"two birds": {
+"en": true,
+"rate": null
+},
+"birds": {
+"en": true,
+"rate": null
+},
+"two balls": {
+"en": true,
+"rate": null
+},
+"balls": {
+"en": true,
+"rate": null
+},
+"two bananas": {
+"en": true,
+"rate": null
+},
+"इन सब में हैं two! हर एक को छुओ और सुनो।": {
+"en": false,
+"rate": null
+},
+"इन सब में हैं": {
+"en": false,
+"rate": null
+},
+"! हर एक को छुओ और सुनो।": {
+"en": false,
+"rate": null
+},
+"सब two!": {
+"en": false,
+"rate": null
+},
+"मिट्ठू को two mangoes दो! प्लेट पर रखो, फिर हरा बटन दबाओ।": {
+"en": false,
+"rate": null
+},
+"मिट्ठू को": {
+"en": false,
+"rate": null
+},
+"दो! प्लेट पर रखो, फिर हरा बटन दबाओ।": {
+"en": false,
+"rate": null
+},
+"हाँ! two mangoes!": {
+"en": false,
+"rate": null
+},
+"हाँ!": {
+"en": false,
+"rate": null
+},
+"two birds कहाँ हैं? छुओ!": {
+"en": false,
+"rate": null
+},
+"कहाँ हैं? छुओ!": {
+"en": false,
+"rate": null
+},
+"ध्यान से देखो। two birds": {
+"en": false,
+"rate": null
+},
+"यह देखो: two birds इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"यह देखो:": {
+"en": false,
+"rate": null
+},
+"इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"इतनी उंगलियाँ उठाओ! हाथ को छुओ।": {
+"en": false,
+"rate": null
+},
+"two उंगलियाँ!": {
+"en": false,
+"rate": null
+},
+"उंगलियाँ!": {
+"en": false,
+"rate": null
+},
+"वाह! तुम तो two बना लेते हो!": {
+"en": false,
+"rate": null
+},
+"वाह! तुम तो": {
+"en": false,
+"rate": null
+},
+"बना लेते हो!": {
+"en": false,
+"rate": null
+},
+"दादी ने माँगे two bananas। मिट्ठू ने रखे three bananas। ठीक करो!": {
+"en": false,
+"rate": null
+},
+"दादी ने माँगे": {
+"en": false,
+"rate": null
+},
+"। मिट्ठू ने रखे": {
+"en": false,
+"rate": null
+},
+"। ठीक करो!": {
+"en": false,
+"rate": null
+},
+"अब ठीक है! two bananas!": {
+"en": false,
+"rate": null
+},
+"अब ठीक है!": {
+"en": false,
+"rate": null
+},
+"two बार! बहुत बढ़िया!": {
+"en": false,
+"rate": null
+},
+"बार! बहुत बढ़िया!": {
+"en": false,
+"rate": null
+},
+"मिट्ठू को one bird दो! प्लेट पर रखो, फिर हरा बटन दबाओ।": {
+"en": false,
+"rate": null
+},
+"bird": {
+"en": true,
+"rate": null
+},
+"हाँ! one bird!": {
+"en": false,
+"rate": null
+},
+"तुम्हारी आँखें और कान बहुत तेज़ हैं!": {
+"en": false,
+"rate": null
+},
+"अब घर में ढूँढो: कौन-सी चीज़ें two हैं? जैसे two slippers! मिल जाए तो छुओ।": {
+"en": false,
+"rate": null
+},
+"अब घर में ढूँढो: कौन-सी चीज़ें": {
+"en": false,
+"rate": null
+},
+"हैं? जैसे": {
+"en": false,
+"rate": null
+},
+"मिल जाए तो छुओ।": {
+"en": false,
+"rate": null
+},
+"शाबाश! two!": {
+"en": false,
+"rate": null
+},
+"मिट्ठू को two bananas दो! प्लेट पर रखो, फिर हरा बटन दबाओ।": {
+"en": false,
+"rate": null
+},
+"हाँ! two bananas!": {
+"en": false,
+"rate": null
+},
+"उंगलियों पर दिखाओ: two! हाथ को छुओ।": {
+"en": false,
+"rate": null
+},
+"उंगलियों पर दिखाओ:": {
+"en": false,
+"rate": null
+},
+"! हाथ को छुओ।": {
+"en": false,
+"rate": null
+},
+"दादी ने माँगे two balls। मिट्ठू ने रखे three balls। ठीक करो!": {
+"en": false,
+"rate": null
+},
+"अब ठीक है! two balls!": {
+"en": false,
+"rate": null
+},
+"two mangoes कहाँ हैं? छुओ!": {
+"en": false,
+"rate": null
+},
+"ध्यान से देखो। two mangoes": {
+"en": false,
+"rate": null
+},
+"यह देखो: two mangoes इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"मम्मी-पापा के साथ घर में जोड़ी ढूँढो: two eyes, two hands, two slippers! हर बार बोलो: two": {
+"en": false,
+"rate": null
+},
+"मम्मी-पापा के साथ घर में जोड़ी ढूँढो:": {
+"en": false,
+"rate": null
+},
+"eyes,": {
+"en": true,
+"rate": null
+},
+"hands,": {
+"en": true,
+"rate": null
+},
+"हर बार बोलो:": {
+"en": false,
+"rate": null
+},
+"मिलो नए नंबर से: three": {
+"en": false,
+"rate": null
+},
+"तुम अब three जानते हो! देखते ही पहचानते हो, और उंगलियों पर दिखाते हो।": {
+"en": false,
+"rate": null
+},
+"नमस्ते {naam}! याद है two? आज मिलते हैं अगले नंबर से!": {
+"en": false,
+"rate": null
+},
+"नमस्ते {naam}! याद है": {
+"en": false,
+"rate": null
+},
+"? आज मिलते हैं अगले नंबर से!": {
+"en": false,
+"rate": null
+},
+"यह हैं two apples।": {
+"en": false,
+"rate": null
+},
+"apples": {
+"en": true,
+"rate": null
+},
+"एक और आया! अब हैं three apples!": {
+"en": false,
+"rate": null
+},
+"उंगलियों पर: one, two, three. three!": {
+"en": false,
+"rate": null
+},
+"one, two, three.": {
+"en": true,
+"rate": null
+},
+"ऑटो के पहिये गिनो: one, two, three. three wheels!": {
+"en": false,
+"rate": null
+},
+"ऑटो के पहिये गिनो:": {
+"en": false,
+"rate": null
+},
+"wheels!": {
+"en": true,
+"rate": null
+},
+"अब तुम बताओ: कहाँ हैं three laddoos? उसे छुओ!": {
+"en": false,
+"rate": null
+},
+"laddoos": {
+"en": true,
+"rate": null
+},
+"शाबाश! three laddoos!": {
+"en": false,
+"rate": null
+},
+"ध्यान से देखो। three मतलब two और एक और।": {
+"en": false,
+"rate": null
+},
+"मतलब": {
+"en": false,
+"rate": null
+},
+"और एक और।": {
+"en": false,
+"rate": null
+},
+"याद रखो: इतने = three। three!": {
+"en": false,
+"rate": null
+},
+"three apples": {
+"en": true,
+"rate": null
+},
+"three cups": {
+"en": true,
+"rate": null
+},
+"cups": {
+"en": true,
+"rate": null
+},
+"three flowers": {
+"en": true,
+"rate": null
+},
+"flowers": {
+"en": true,
+"rate": null
+},
+"three laddoos": {
+"en": true,
+"rate": null
+},
+"इन सब में हैं three! हर एक को छुओ और सुनो।": {
+"en": false,
+"rate": null
+},
+"सब three!": {
+"en": false,
+"rate": null
+},
+"मिट्ठू को three apples दो! प्लेट पर रखो, फिर हरा बटन दबाओ।": {
+"en": false,
+"rate": null
+},
+"हाँ! three apples!": {
+"en": false,
+"rate": null
+},
+"three cups कहाँ हैं? छुओ!": {
+"en": false,
+"rate": null
+},
+"ध्यान से देखो। three cups": {
+"en": false,
+"rate": null
+},
+"यह देखो: three cups इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"three उंगलियाँ!": {
+"en": false,
+"rate": null
+},
+"वाह! तुम तो three बना लेते हो!": {
+"en": false,
+"rate": null
+},
+"दादी ने माँगे three laddoos। मिट्ठू ने रखे two laddoos। ठीक करो!": {
+"en": false,
+"rate": null
+},
+"अब ठीक है! three laddoos!": {
+"en": false,
+"rate": null
+},
+"three बार! बहुत बढ़िया!": {
+"en": false,
+"rate": null
+},
+"मिट्ठू को one cup दो! प्लेट पर रखो, फिर हरा बटन दबाओ।": {
+"en": false,
+"rate": null
+},
+"cup": {
+"en": true,
+"rate": null
+},
+"हाँ! one cup!": {
+"en": false,
+"rate": null
+},
+"घर में three चीज़ें रखो, जैसे three spoons! हो जाए तो छुओ।": {
+"en": false,
+"rate": null
+},
+"घर में": {
+"en": false,
+"rate": null
+},
+"चीज़ें रखो, जैसे": {
+"en": false,
+"rate": null
+},
+"spoons!": {
+"en": true,
+"rate": null
+},
+"हो जाए तो छुओ।": {
+"en": false,
+"rate": null
+},
+"शाबाश! three!": {
+"en": false,
+"rate": null
+},
+"मिट्ठू को three laddoos दो! प्लेट पर रखो, फिर हरा बटन दबाओ।": {
+"en": false,
+"rate": null
+},
+"हाँ! three laddoos!": {
+"en": false,
+"rate": null
+},
+"उंगलियों पर दिखाओ: three! हाथ को छुओ।": {
+"en": false,
+"rate": null
+},
+"दादी ने माँगे three flowers। मिट्ठू ने रखे four flowers। ठीक करो!": {
+"en": false,
+"rate": null
+},
+"अब ठीक है! three flowers!": {
+"en": false,
+"rate": null
+},
+"three apples कहाँ हैं? छुओ!": {
+"en": false,
+"rate": null
+},
+"ध्यान से देखो। three apples": {
+"en": false,
+"rate": null
+},
+"यह देखो: three apples इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"ऑटो दिखे तो पहिये गिनो: one, two, three. three! और खाने पर three spoons रखो।": {
+"en": false,
+"rate": null
+},
+"ऑटो दिखे तो पहिये गिनो:": {
+"en": false,
+"rate": null
+},
+"! और खाने पर": {
+"en": false,
+"rate": null
+},
+"spoons": {
+"en": true,
+"rate": null
+},
+"रखो।": {
+"en": false,
+"rate": null
+},
+"आज का खेल: one, two, three!": {
+"en": false,
+"rate": null
+},
+"आज का खेल:": {
+"en": false,
+"rate": null
+},
+"one, two, three!": {
+"en": true,
+"rate": null
+},
+"तुम one, two और three में फ़र्क पहचानते हो!": {
+"en": false,
+"rate": null
+},
+"तुम": {
+"en": false,
+"rate": null
+},
+"one, two": {
+"en": true,
+"rate": null
+},
+"में फ़र्क पहचानते हो!": {
+"en": false,
+"rate": null
+},
+"नमस्ते {naam}! आज दादी की रसोई में नंबर का खेल!": {
+"en": false,
+"rate": null
+},
+"तीन प्लेटें: one, two, three।": {
+"en": false,
+"rate": null
+},
+"तीन प्लेटें:": {
+"en": false,
+"rate": null
+},
+",": {
+"en": false,
+"rate": null
+},
+"दादी को चाहिए three biscuits वाली प्लेट। कौन-सी? छुओ!": {
+"en": false,
+"rate": null
+},
+"दादी को चाहिए": {
+"en": false,
+"rate": null
+},
+"biscuits": {
+"en": true,
+"rate": null
+},
+"वाली प्लेट। कौन-सी? छुओ!": {
+"en": false,
+"rate": null
+},
+"हाँ! three biscuits!": {
+"en": false,
+"rate": null
+},
+"जिसमें सबसे ज़्यादा हैं। three": {
+"en": false,
+"rate": null
+},
+"जिसमें सबसे ज़्यादा हैं।": {
+"en": false,
+"rate": null
+},
+"आज हम सुनेंगे, देखेंगे, और सही वाला ढूँढेंगे!": {
+"en": false,
+"rate": null
+},
+"two cups कहाँ हैं? छुओ!": {
+"en": false,
+"rate": null
+},
+"ध्यान से देखो। two cups": {
+"en": false,
+"rate": null
+},
+"यह देखो: two cups इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"मिट्ठू को three mangoes दो! प्लेट पर रखो, फिर हरा बटन दबाओ।": {
+"en": false,
+"rate": null
+},
+"हाँ! three mangoes!": {
+"en": false,
+"rate": null
+},
+"one car कहाँ हैं? छुओ!": {
+"en": false,
+"rate": null
+},
+"car": {
+"en": true,
+"rate": null
+},
+"ध्यान से देखो। one car": {
+"en": false,
+"rate": null
+},
+"यह देखो: one car इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"वाह! बहुत बढ़िया!": {
+"en": false,
+"rate": null
+},
+"one उंगलियाँ!": {
+"en": false,
+"rate": null
+},
+"दादी ने माँगे three bananas। मिट्ठू ने रखे two bananas। ठीक करो!": {
+"en": false,
+"rate": null
+},
+"अब ठीक है! three bananas!": {
+"en": false,
+"rate": null
+},
+"तुमने मिट्ठू की ग़लती पकड़ ली!": {
+"en": false,
+"rate": null
+},
+"हर प्लेट को उतनी उंगलियों वाली टोकरी में डालो।": {
+"en": false,
+"rate": null
+},
+"one diya": {
+"en": true,
+"rate": null
+},
+"diya": {
+"en": true,
+"rate": null
+},
+"three diyas": {
+"en": true,
+"rate": null
+},
+"diyas": {
+"en": true,
+"rate": null
+},
+"two diyas": {
+"en": true,
+"rate": null
+},
+"one laddoo": {
+"en": true,
+"rate": null
+},
+"laddoo": {
+"en": true,
+"rate": null
+},
+"two laddoos": {
+"en": true,
+"rate": null
+},
+"मम्मी या पापा से कहो: two rotis दो! मिल जाएँ तो छुओ।": {
+"en": false,
+"rate": null
+},
+"मम्मी या पापा से कहो:": {
+"en": false,
+"rate": null
+},
+"rotis": {
+"en": true,
+"rate": null
+},
+"दो! मिल जाएँ तो छुओ।": {
+"en": false,
+"rate": null
+},
+"शाबाश! two rotis!": {
+"en": false,
+"rate": null
+},
+"rotis!": {
+"en": true,
+"rate": null
+},
+"मिट्ठू को three biscuits दो! प्लेट पर रखो, फिर हरा बटन दबाओ।": {
+"en": false,
+"rate": null
+},
+"one flower कहाँ हैं? छुओ!": {
+"en": false,
+"rate": null
+},
+"flower": {
+"en": true,
+"rate": null
+},
+"ध्यान से देखो। one flower": {
+"en": false,
+"rate": null
+},
+"यह देखो: one flower इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"मिट्ठू को three stars दो! प्लेट पर रखो, फिर हरा बटन दबाओ।": {
+"en": false,
+"rate": null
+},
+"stars": {
+"en": true,
+"rate": null
+},
+"हाँ! three stars!": {
+"en": false,
+"rate": null
+},
+"दादी ने माँगे two flowers। मिट्ठू ने रखे three flowers। ठीक करो!": {
+"en": false,
+"rate": null
+},
+"अब ठीक है! two flowers!": {
+"en": false,
+"rate": null
+},
+"खाने के समय कहो: two rotis दो, three spoons दो! मम्मी-पापा ग़लत दें तो पकड़ो!": {
+"en": false,
+"rate": null
+},
+"खाने के समय कहो:": {
+"en": false,
+"rate": null
+},
+"दो,": {
+"en": false,
+"rate": null
+},
+"दो! मम्मी-पापा ग़लत दें तो पकड़ो!": {
+"en": false,
+"rate": null
+},
+"आज देखेंगे नंबर कैसे लिखते हैं: one, two, three!": {
+"en": false,
+"rate": null
+},
+"आज देखेंगे नंबर कैसे लिखते हैं:": {
+"en": false,
+"rate": null
+},
+"तुमने one, two, three लिखे हुए पहचाने!": {
+"en": false,
+"rate": null
+},
+"तुमने": {
+"en": false,
+"rate": null
+},
+"one, two, three": {
+"en": true,
+"rate": null
+},
+"लिखे हुए पहचाने!": {
+"en": false,
+"rate": null
+},
+"तुम one, two, three जानते हो। आज देखो, इन्हें लिखते कैसे हैं!": {
+"en": false,
+"rate": null
+},
+"जानते हो। आज देखो, इन्हें लिखते कैसे हैं!": {
+"en": false,
+"rate": null
+},
+"one diya। इसे ऐसे लिखते हैं: one। सीधी लाइन, जैसे एक मोमबत्ती।": {
+"en": false,
+"rate": null
+},
+"। इसे ऐसे लिखते हैं:": {
+"en": false,
+"rate": null
+},
+"सीधी लाइन, जैसे एक मोमबत्ती।": {
+"en": false,
+"rate": null
+},
+"two birds। इसे ऐसे लिखते हैं: two। जैसे पानी में बैठी बतख़।": {
+"en": false,
+"rate": null
+},
+"जैसे पानी में बैठी बतख़।": {
+"en": false,
+"rate": null
+},
+"three balls। इसे ऐसे लिखते हैं: three। दो गोल पेट!": {
+"en": false,
+"rate": null
+},
+"दो गोल पेट!": {
+"en": false,
+"rate": null
+},
+"अब बताओ: इनमें two कौन-सा है? छुओ!": {
+"en": false,
+"rate": null
+},
+"अब बताओ: इनमें": {
+"en": false,
+"rate": null
+},
+"कौन-सा है? छुओ!": {
+"en": false,
+"rate": null
+},
+"हाँ! यह है two!": {
+"en": false,
+"rate": null
+},
+"हाँ! यह है": {
+"en": false,
+"rate": null
+},
+"two जैसे बतख़।": {
+"en": false,
+"rate": null
+},
+"जैसे बतख़।": {
+"en": false,
+"rate": null
+},
+"One, two, three! अब तुम इन्हें पहचानोगे।": {
+"en": false,
+"rate": null
+},
+"One, two, three!": {
+"en": true,
+"rate": null
+},
+"अब तुम इन्हें पहचानोगे।": {
+"en": false,
+"rate": null
+},
+"कौन-सा है one? छुओ!": {
+"en": false,
+"rate": null
+},
+"कौन-सा है": {
+"en": false,
+"rate": null
+},
+"? छुओ!": {
+"en": false,
+"rate": null
+},
+"याद करो, कैसे लिखते हैं one": {
+"en": false,
+"rate": null
+},
+"याद करो, कैसे लिखते हैं": {
+"en": false,
+"rate": null
+},
+"यह है one इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"कौन-सा है three? छुओ!": {
+"en": false,
+"rate": null
+},
+"याद करो, कैसे लिखते हैं three": {
+"en": false,
+"rate": null
+},
+"यह है three इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"यह है two। प्लेट पर इतने apples रखो, फिर हरा बटन।": {
+"en": false,
+"rate": null
+},
+"। प्लेट पर इतने": {
+"en": false,
+"rate": null
+},
+"रखो, फिर हरा बटन।": {
+"en": false,
+"rate": null
+},
+"हाँ! two मतलब two apples!": {
+"en": false,
+"rate": null
+},
+"यह है three। इतनी उंगलियाँ उठाओ!": {
+"en": false,
+"rate": null
+},
+"। इतनी उंगलियाँ उठाओ!": {
+"en": false,
+"rate": null
+},
+"वाह! तुम तो नंबर पढ़ने लगे!": {
+"en": false,
+"rate": null
+},
+"यह है three इतने वाली प्लेट छुओ।": {
+"en": false,
+"rate": null
+},
+"इतने वाली प्लेट छुओ।": {
+"en": false,
+"rate": null
+},
+"three मतलब इतने: three mangoes": {
+"en": false,
+"rate": null
+},
+"मतलब इतने:": {
+"en": false,
+"rate": null
+},
+"यह वाली: three mangoes इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"यह वाली:": {
+"en": false,
+"rate": null
+},
+"हर नंबर को उतनी चीज़ों से मिलाओ।": {
+"en": false,
+"rate": null
+},
+"यह है one। प्लेट पर इतने balls रखो, फिर हरा बटन।": {
+"en": false,
+"rate": null
+},
+"हाँ! one मतलब one ball!": {
+"en": false,
+"rate": null
+},
+"ball": {
+"en": true,
+"rate": null
+},
+"बहुत बढ़िया!": {
+"en": false,
+"rate": null
+},
+"सिर्फ़ three वाले बुलबुले फोड़ो!": {
+"en": false,
+"rate": null
+},
+"वाले बुलबुले फोड़ो!": {
+"en": false,
+"rate": null
+},
+"One, two, three: एक के बाद एक छुओ।": {
+"en": false,
+"rate": null
+},
+"One, two, three:": {
+"en": true,
+"rate": null
+},
+"एक के बाद एक छुओ।": {
+"en": false,
+"rate": null
+},
+"घर में फ़ोन या टीवी रिमोट पर one, two, three ढूँढो! मिल जाएँ तो छुओ।": {
+"en": false,
+"rate": null
+},
+"घर में फ़ोन या टीवी रिमोट पर": {
+"en": false,
+"rate": null
+},
+"ढूँढो! मिल जाएँ तो छुओ।": {
+"en": false,
+"rate": null
+},
+"कौन-सा है two? छुओ!": {
+"en": false,
+"rate": null
+},
+"याद करो, कैसे लिखते हैं two": {
+"en": false,
+"rate": null
+},
+"यह है two इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"यह है three। प्लेट पर इतने balls रखो, फिर हरा बटन।": {
+"en": false,
+"rate": null
+},
+"हाँ! three मतलब three balls!": {
+"en": false,
+"rate": null
+},
+"यह है one। इतनी उंगलियाँ उठाओ!": {
+"en": false,
+"rate": null
+},
+"मम्मी-पापा के फ़ोन या टीवी रिमोट पर one, two, three ढूँढो!": {
+"en": false,
+"rate": null
+},
+"मम्मी-पापा के फ़ोन या टीवी रिमोट पर": {
+"en": false,
+"rate": null
+},
+"ढूँढो!": {
+"en": false,
+"rate": null
+},
+"आज हम लिखेंगे: one, two, three!": {
+"en": false,
+"rate": null
+},
+"आज हम लिखेंगे:": {
+"en": false,
+"rate": null
+},
+"तुमने one, two, three लिखना सीखा!": {
+"en": false,
+"rate": null
+},
+"लिखना सीखा!": {
+"en": false,
+"rate": null
+},
+"आज हम one, two, three लिखेंगे! हरे गोले से शुरू करना, और लाइन के ऊपर-ऊपर उंगली चलाना।": {
+"en": false,
+"rate": null
+},
+"आज हम": {
+"en": false,
+"rate": null
+},
+"लिखेंगे! हरे गोले से शुरू करना, और लाइन के ऊपर-ऊपर उंगली चलाना।": {
+"en": false,
+"rate": null
+},
+"पहले मिट्ठू दिखाएगा, फिर तुम्हारी बारी।": {
+"en": false,
+"rate": null
+},
+"चलो one लिखें! ऊपर से नीचे, सीधी लाइन।": {
+"en": false,
+"rate": null
+},
+"चलो": {
+"en": false,
+"rate": null
+},
+"लिखें! ऊपर से नीचे, सीधी लाइन।": {
+"en": false,
+"rate": null
+},
+"अब खुद लिखो: one": {
+"en": false,
+"rate": null
+},
+"अब खुद लिखो:": {
+"en": false,
+"rate": null
+},
+"अब two। ऊपर गोल घुमाओ, फिर नीचे, फिर सीधे।": {
+"en": false,
+"rate": null
+},
+"अब": {
+"en": false,
+"rate": null
+},
+"। ऊपर गोल घुमाओ, फिर नीचे, फिर सीधे।": {
+"en": false,
+"rate": null
+},
+"अब खुद लिखो: two": {
+"en": false,
+"rate": null
+},
+"वाह! One और two लिख लिए!": {
+"en": false,
+"rate": null
+},
+"वाह!": {
+"en": false,
+"rate": null
+},
+"One": {
+"en": true,
+"rate": null
+},
+"लिख लिए!": {
+"en": false,
+"rate": null
+},
+"अब three। दो गोल पेट!": {
+"en": false,
+"rate": null
+},
+"। दो गोल पेट!": {
+"en": false,
+"rate": null
+},
+"अब खुद लिखो: three": {
+"en": false,
+"rate": null
+},
+"डिब्बे में three laddoos रखो।": {
+"en": false,
+"rate": null
+},
+"डिब्बे में": {
+"en": false,
+"rate": null
+},
+"देखो: three laddoos और two खाली।": {
+"en": false,
+"rate": null
+},
+"देखो:": {
+"en": false,
+"rate": null
+},
+"खाली।": {
+"en": false,
+"rate": null
+},
+"तुमने one, two, three लिखे!": {
+"en": false,
+"rate": null
+},
+"लिखे!": {
+"en": false,
+"rate": null
+},
+"आटे या रेत में उंगली से one, two, three लिखो! लिख लो तो छुओ।": {
+"en": false,
+"rate": null
+},
+"आटे या रेत में उंगली से": {
+"en": false,
+"rate": null
+},
+"लिखो! लिख लो तो छुओ।": {
+"en": false,
+"rate": null
+},
+"लिखो: one": {
+"en": false,
+"rate": null
+},
+"लिखो:": {
+"en": false,
+"rate": null
+},
+"लिखो: two": {
+"en": false,
+"rate": null
+},
+"लिखो: three": {
+"en": false,
+"rate": null
+},
+"मम्मी-पापा के साथ आटे में या कॉपी में one, two, three लिखो!": {
+"en": false,
+"rate": null
+},
+"मम्मी-पापा के साथ आटे में या कॉपी में": {
+"en": false,
+"rate": null
+},
+"लिखो!": {
+"en": false,
+"rate": null
+},
+"मिलो नए लेटर से: m": {
+"en": false,
+"rate": null
+},
+"मिलो नए लेटर से:": {
+"en": false,
+"rate": null
+},
+"m": {
+"en": true,
+"rate": null
+},
+"तुम अब m पहचानते हो, और उसकी आवाज़ भी जानते हो: mm mm mm": {
+"en": false,
+"rate": null
+},
+"पहचानते हो, और उसकी आवाज़ भी जानते हो:": {
+"en": false,
+"rate": null
+},
+"mm": {
+"en": true,
+"rate": 0.7
+},
+"नमस्ते {naam}! आज हम एक नई आवाज़ सीखेंगे। सुनो!": {
+"en": false,
+"rate": null
+},
+"mango! mm mm mm": {
+"en": true,
+"rate": null
+},
+"mango!": {
+"en": true,
+"rate": null
+},
+"mm mango. mango! सुनो, शुरू में mm": {
+"en": false,
+"rate": null
+},
+"mango.": {
+"en": true,
+"rate": null
+},
+"सुनो, शुरू में": {
+"en": false,
+"rate": null
+},
+"अब बताओ, इनमें से mm mango कौन-सा है? उसे छुओ!": {
+"en": false,
+"rate": null
+},
+"अब बताओ, इनमें से": {
+"en": false,
+"rate": null
+},
+"कौन-सा है? उसे छुओ!": {
+"en": false,
+"rate": null
+},
+"शाबाश! mm mango!": {
+"en": false,
+"rate": null
+},
+"सुनो: mm mango. पीला-हरा, मीठा फल!": {
+"en": false,
+"rate": null
+},
+"सुनो:": {
+"en": false,
+"rate": null
+},
+"पीला-हरा, मीठा फल!": {
+"en": false,
+"rate": null
+},
+"mm moon. moon! यह भी mm से शुरू!": {
+"en": false,
+"rate": null
+},
+"moon.": {
+"en": true,
+"rate": null
+},
+"moon!": {
+"en": true,
+"rate": null
+},
+"यह भी": {
+"en": false,
+"rate": null
+},
+"से शुरू!": {
+"en": false,
+"rate": null
+},
+"mm milk. milk! यह भी!": {
+"en": false,
+"rate": null
+},
+"milk.": {
+"en": true,
+"rate": null
+},
+"milk!": {
+"en": true,
+"rate": null
+},
+"यह भी!": {
+"en": false,
+"rate": null
+},
+"अब देखो! mango बन गया एक लेटर! यह है m. m बोलता है mm": {
+"en": false,
+"rate": null
+},
+"अब देखो!": {
+"en": false,
+"rate": null
+},
+"बन गया एक लेटर! यह है": {
+"en": false,
+"rate": null
+},
+"m.": {
+"en": true,
+"rate": null
+},
+"बोलता है": {
+"en": false,
+"rate": null
+},
+"याद रखो: m, mango जैसा: mm mm mm": {
+"en": false,
+"rate": null
+},
+"याद रखो:": {
+"en": false,
+"rate": null
+},
+"m,": {
+"en": true,
+"rate": null
+},
+"जैसा:": {
+"en": false,
+"rate": null
+},
+"mango! को छुओ! हर बार यह बोलेगा mm तुम भी साथ में बोलो!": {
+"en": false,
+"rate": null
+},
+"को छुओ! हर बार यह बोलेगा": {
+"en": false,
+"rate": null
+},
+"तुम भी साथ में बोलो!": {
+"en": false,
+"rate": null
+},
+"वाह! तुमने mm पाँच बार बोला!": {
+"en": false,
+"rate": null
+},
+"वाह! तुमने": {
+"en": false,
+"rate": null
+},
+"पाँच बार बोला!": {
+"en": false,
+"rate": null
+},
+"mm mango.": {
+"en": true,
+"rate": null
+},
+"mm moon.": {
+"en": true,
+"rate": null
+},
+"mm milk.": {
+"en": true,
+"rate": null
+},
+"mm mouse.": {
+"en": true,
+"rate": null
+},
+"mouse.": {
+"en": true,
+"rate": null
+},
+"यह सब mm से शुरू होते हैं! हर एक को छुओ और सुनो।": {
+"en": false,
+"rate": null
+},
+"यह सब": {
+"en": false,
+"rate": null
+},
+"से शुरू होते हैं! हर एक को छुओ और सुनो।": {
+"en": false,
+"rate": null
+},
+"सब mm से शुरू!": {
+"en": false,
+"rate": null
+},
+"कौन-सा mm से शुरू होता है? सुनो:": {
+"en": false,
+"rate": null
+},
+"कौन-सा": {
+"en": false,
+"rate": null
+},
+"से शुरू होता है? सुनो:": {
+"en": false,
+"rate": null
+},
+"banana": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: mm mango. banana.": {
+"en": false,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़:": {
+"en": false,
+"rate": null
+},
+"banana.": {
+"en": true,
+"rate": null
+},
+"mm mango! यह mm से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"यह": {
+"en": false,
+"rate": null
+},
+"से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"star": {
+"en": true,
+"rate": null
+},
+"moon": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: mm moon. star.": {
+"en": false,
+"rate": null
+},
+"star.": {
+"en": true,
+"rate": null
+},
+"mm moon! यह mm से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"tea": {
+"en": true,
+"rate": null
+},
+"milk": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: mm milk. tea.": {
+"en": false,
+"rate": null
+},
+"tea.": {
+"en": true,
+"rate": null
+},
+"mm milk! यह mm से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"mouse": {
+"en": true,
+"rate": null
+},
+"cat": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: mm mouse. cat.": {
+"en": false,
+"rate": null
+},
+"cat.": {
+"en": true,
+"rate": null
+},
+"mm mouse! यह mm से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"mouse!": {
+"en": true,
+"rate": null
+},
+"तुम्हारे कान तो बहुत तेज़ हैं! mm mm mm": {
+"en": false,
+"rate": null
+},
+"तुम्हारे कान तो बहुत तेज़ हैं!": {
+"en": false,
+"rate": null
+},
+"यह है लेटर m. mango जैसा दिखता है! इसे छुओ।": {
+"en": false,
+"rate": null
+},
+"यह है लेटर": {
+"en": false,
+"rate": null
+},
+"जैसा दिखता है! इसे छुओ।": {
+"en": false,
+"rate": null
+},
+"यह है m. यह बोलता है mm": {
+"en": false,
+"rate": null
+},
+"यह बोलता है": {
+"en": false,
+"rate": null
+},
+"सिर्फ़ m वाले बुलबुले फोड़ो!": {
+"en": false,
+"rate": null
+},
+"चलो m लिखें! पहले खड़ी लाइन, फिर दो पहाड़। हरे गोले से शुरू करो।": {
+"en": false,
+"rate": null
+},
+"लिखें!": {
+"en": false,
+"rate": null
+},
+"पहले खड़ी लाइन, फिर दो पहाड़।": {
+"en": false,
+"rate": null
+},
+"हरे गोले से शुरू करो।": {
+"en": false,
+"rate": null
+},
+"एक बार और! अब खुद लिखो।": {
+"en": false,
+"rate": null
+},
+"तुमने m लिखा! शाबाश!": {
+"en": false,
+"rate": null
+},
+"लिखा! शाबाश!": {
+"en": false,
+"rate": null
+},
+"डायनासोर को सिर्फ़ mm वाली चीज़ें पसंद हैं! बाकी बंदर को दो।": {
+"en": false,
+"rate": null
+},
+"डायनासोर को सिर्फ़": {
+"en": false,
+"rate": null
+},
+"वाली चीज़ें पसंद हैं! बाकी बंदर को दो।": {
+"en": false,
+"rate": null
+},
+"ABC गाना! साथ में गाओ: A to C": {
+"en": false,
+"rate": null
+},
+"ABC गाना! साथ में गाओ:": {
+"en": false,
+"rate": null
+},
+"A to C": {
+"en": true,
+"rate": null
+},
+"A": {
+"en": true,
+"rate": null
+},
+"B": {
+"en": true,
+"rate": null
+},
+"C": {
+"en": true,
+"rate": null
+},
+"ABC ट्रेन! A to C. खाली डिब्बों में सही लेटर लगाओ।": {
+"en": false,
+"rate": null
+},
+"ABC ट्रेन!": {
+"en": false,
+"rate": null
+},
+"A to C.": {
+"en": true,
+"rate": null
+},
+"खाली डिब्बों में सही लेटर लगाओ।": {
+"en": false,
+"rate": null
+},
+"अब अपने घर में mobile ढूँढो! Mobile भी mm से शुरू होता है। मिल गया?": {
+"en": false,
+"rate": null
+},
+"अब अपने घर में": {
+"en": false,
+"rate": null
+},
+"mobile": {
+"en": true,
+"rate": null
+},
+"Mobile": {
+"en": true,
+"rate": null
+},
+"भी": {
+"en": false,
+"rate": null
+},
+"से शुरू होता है। मिल गया?": {
+"en": false,
+"rate": null
+},
+"शाबाश! बोलो: mm mobile!": {
+"en": false,
+"rate": null
+},
+"शाबाश! बोलो:": {
+"en": false,
+"rate": null
+},
+"mobile!": {
+"en": true,
+"rate": null
+},
+"कौन-सा लेटर बोलता है mm?": {
+"en": false,
+"rate": null
+},
+"कौन-सा लेटर बोलता है": {
+"en": false,
+"rate": null
+},
+"?": {
+"en": false,
+"rate": null
+},
+"ध्यान से सुनो: mm mm": {
+"en": false,
+"rate": null
+},
+"ध्यान से सुनो:": {
+"en": false,
+"rate": null
+},
+"यह वाला: mm इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"यह वाला:": {
+"en": false,
+"rate": null
+},
+"यह है m यह बोलता है mm कौन-सी पिक्चर mm से शुरू होती है?": {
+"en": false,
+"rate": null
+},
+"कौन-सी पिक्चर": {
+"en": false,
+"rate": null
+},
+"से शुरू होती है?": {
+"en": false,
+"rate": null
+},
+"हर पिक्चर पर 🔊 दबाकर सुनो।": {
+"en": false,
+"rate": null
+},
+"mm mango! इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"fish": {
+"en": true,
+"rate": null
+},
+"mm moon! इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"सुनो। क्या यह mm से शुरू होता है?": {
+"en": false,
+"rate": null
+},
+"सुनो। क्या यह": {
+"en": false,
+"rate": null
+},
+"से शुरू होता है?": {
+"en": false,
+"rate": null
+},
+"mango! को छुओ, हर बार यह बोलेगा mm": {
+"en": false,
+"rate": null
+},
+"को छुओ, हर बार यह बोलेगा": {
+"en": false,
+"rate": null
+},
+"यह सब mm से शुरू होते हैं! छुओ और सुनो।": {
+"en": false,
+"rate": null
+},
+"से शुरू होते हैं! छुओ और सुनो।": {
+"en": false,
+"rate": null
+},
+"यह है m. इसे छुओ।": {
+"en": false,
+"rate": null
+},
+"इसे छुओ।": {
+"en": false,
+"rate": null
+},
+"चलो m लिखें! हरे गोले से शुरू करो।": {
+"en": false,
+"rate": null
+},
+"लिखें! हरे गोले से शुरू करो।": {
+"en": false,
+"rate": null
+},
+"घर में mm वाली चीज़ें ढूँढो: mobile, mirror, mug! छूकर बोलो: mm mobile!": {
+"en": false,
+"rate": null
+},
+"वाली चीज़ें ढूँढो:": {
+"en": false,
+"rate": null
+},
+"mobile, mirror, mug!": {
+"en": true,
+"rate": null
+},
+"छूकर बोलो:": {
+"en": false,
+"rate": null
+},
+"मिलो नए लेटर से: a": {
+"en": false,
+"rate": null
+},
+"a": {
+"en": true,
+"rate": null
+},
+"तुम अब a पहचानते हो, और उसकी आवाज़ भी जानते हो: ah ah ah": {
+"en": false,
+"rate": null
+},
+"ah": {
+"en": true,
+"rate": 0.7
+},
+"apple! ah ah ah": {
+"en": true,
+"rate": null
+},
+"apple!": {
+"en": true,
+"rate": null
+},
+"ah apple. apple! सुनो, शुरू में ah": {
+"en": false,
+"rate": null
+},
+"apple.": {
+"en": true,
+"rate": null
+},
+"अब बताओ, इनमें से ah apple कौन-सा है? उसे छुओ!": {
+"en": false,
+"rate": null
+},
+"apple": {
+"en": true,
+"rate": null
+},
+"शाबाश! ah apple!": {
+"en": false,
+"rate": null
+},
+"सुनो: ah apple. लाल, गोल फल!": {
+"en": false,
+"rate": null
+},
+"लाल, गोल फल!": {
+"en": false,
+"rate": null
+},
+"ah ant. ant! यह भी ah से शुरू!": {
+"en": false,
+"rate": null
+},
+"ant.": {
+"en": true,
+"rate": null
+},
+"ant!": {
+"en": true,
+"rate": null
+},
+"ah arrow. arrow! यह भी!": {
+"en": false,
+"rate": null
+},
+"arrow.": {
+"en": true,
+"rate": null
+},
+"arrow!": {
+"en": true,
+"rate": null
+},
+"अब देखो! apple बन गया एक लेटर! यह है a. a बोलता है ah": {
+"en": false,
+"rate": null
+},
+"a.": {
+"en": true,
+"rate": null
+},
+"याद रखो: a, apple जैसा: ah ah ah": {
+"en": false,
+"rate": null
+},
+"a,": {
+"en": true,
+"rate": null
+},
+"apple! को छुओ! हर बार यह बोलेगा ah तुम भी साथ में बोलो!": {
+"en": false,
+"rate": null
+},
+"वाह! तुमने ah पाँच बार बोला!": {
+"en": false,
+"rate": null
+},
+"ah apple.": {
+"en": true,
+"rate": null
+},
+"ah ant.": {
+"en": true,
+"rate": null
+},
+"ah arrow.": {
+"en": true,
+"rate": null
+},
+"ah axe.": {
+"en": true,
+"rate": null
+},
+"axe.": {
+"en": true,
+"rate": null
+},
+"यह सब ah से शुरू होते हैं! हर एक को छुओ और सुनो।": {
+"en": false,
+"rate": null
+},
+"सब ah से शुरू!": {
+"en": false,
+"rate": null
+},
+"कौन-सा ah से शुरू होता है? सुनो:": {
+"en": false,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: ah apple. banana.": {
+"en": false,
+"rate": null
+},
+"ah apple! यह ah से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"ant": {
+"en": true,
+"rate": null
+},
+"bee": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: ah ant. bee.": {
+"en": false,
+"rate": null
+},
+"bee.": {
+"en": true,
+"rate": null
+},
+"ah ant! यह ah से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"arrow": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: ah arrow. star.": {
+"en": false,
+"rate": null
+},
+"ah arrow! यह ah से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"axe": {
+"en": true,
+"rate": null
+},
+"hammer": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: ah axe. hammer.": {
+"en": false,
+"rate": null
+},
+"hammer.": {
+"en": true,
+"rate": null
+},
+"ah axe! यह ah से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"axe!": {
+"en": true,
+"rate": null
+},
+"तुम्हारे कान तो बहुत तेज़ हैं! ah ah ah": {
+"en": false,
+"rate": null
+},
+"यह है लेटर a. apple जैसा दिखता है! इसे छुओ।": {
+"en": false,
+"rate": null
+},
+"यह है a. यह बोलता है ah": {
+"en": false,
+"rate": null
+},
+"सिर्फ़ a वाले बुलबुले फोड़ो!": {
+"en": false,
+"rate": null
+},
+"चलो a लिखें! पहले गोल, फिर छोटी लाइन। हरे गोले से शुरू करो।": {
+"en": false,
+"rate": null
+},
+"पहले गोल, फिर छोटी लाइन।": {
+"en": false,
+"rate": null
+},
+"तुमने a लिखा! शाबाश!": {
+"en": false,
+"rate": null
+},
+"डायनासोर को सिर्फ़ ah वाली चीज़ें पसंद हैं! बाकी बंदर को दो।": {
+"en": false,
+"rate": null
+},
+"ABC गाना! साथ में गाओ: A to E": {
+"en": false,
+"rate": null
+},
+"A to E": {
+"en": true,
+"rate": null
+},
+"D": {
+"en": true,
+"rate": null
+},
+"E": {
+"en": true,
+"rate": null
+},
+"ABC ट्रेन! A to E. खाली डिब्बों में सही लेटर लगाओ।": {
+"en": false,
+"rate": null
+},
+"A to E.": {
+"en": true,
+"rate": null
+},
+"क्या घर में apple है? या कोई चींटी, ant? दोनों ah से शुरू होते हैं। मिला?": {
+"en": false,
+"rate": null
+},
+"क्या घर में": {
+"en": false,
+"rate": null
+},
+"है? या कोई चींटी,": {
+"en": false,
+"rate": null
+},
+"ant?": {
+"en": true,
+"rate": null
+},
+"दोनों": {
+"en": false,
+"rate": null
+},
+"से शुरू होते हैं। मिला?": {
+"en": false,
+"rate": null
+},
+"शाबाश! बोलो: ah apple!": {
+"en": false,
+"rate": null
+},
+"कौन-सा लेटर बोलता है ah?": {
+"en": false,
+"rate": null
+},
+"ध्यान से सुनो: ah ah": {
+"en": false,
+"rate": null
+},
+"यह वाला: ah इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"यह है a यह बोलता है ah कौन-सी पिक्चर ah से शुरू होती है?": {
+"en": false,
+"rate": null
+},
+"ah apple! इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"ah ant! इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"सुनो। क्या यह ah से शुरू होता है?": {
+"en": false,
+"rate": null
+},
+"apple! को छुओ, हर बार यह बोलेगा ah": {
+"en": false,
+"rate": null
+},
+"यह सब ah से शुरू होते हैं! छुओ और सुनो।": {
+"en": false,
+"rate": null
+},
+"यह है a. इसे छुओ।": {
+"en": false,
+"rate": null
+},
+"चलो a लिखें! हरे गोले से शुरू करो।": {
+"en": false,
+"rate": null
+},
+"खाना खाते समय बोलो: ah apple! और चींटी दिखे तो: ah ant!": {
+"en": false,
+"rate": null
+},
+"खाना खाते समय बोलो:": {
+"en": false,
+"rate": null
+},
+"और चींटी दिखे तो:": {
+"en": false,
+"rate": null
+},
+"आवाज़ मिलाओ: mm ah": {
+"en": false,
+"rate": null
+},
+"आवाज़ मिलाओ:": {
+"en": false,
+"rate": null
+},
+"तुम अब यह सब आवाज़ें अलग-अलग पहचानते हो: mm ah": {
+"en": false,
+"rate": null
+},
+"तुम अब यह सब आवाज़ें अलग-अलग पहचानते हो:": {
+"en": false,
+"rate": null
+},
+"आज हम सारी आवाज़ें मिलाएँगे! याद है यह?": {
+"en": false,
+"rate": null
+},
+"m: mm mm mango!": {
+"en": true,
+"rate": null
+},
+"m:": {
+"en": true,
+"rate": null
+},
+"a: ah ah apple!": {
+"en": true,
+"rate": null
+},
+"a:": {
+"en": true,
+"rate": null
+},
+"अब बताओ, कौन बोलता है ah? उसे छुओ!": {
+"en": false,
+"rate": null
+},
+"अब बताओ, कौन बोलता है": {
+"en": false,
+"rate": null
+},
+"शाबाश! a बोलता है ah": {
+"en": false,
+"rate": null
+},
+"सुनो: ah apple!": {
+"en": false,
+"rate": null
+},
+"चलो, खेलते हैं!": {
+"en": false,
+"rate": null
+},
+"कौन-सी चीज़ mm से शुरू होती है? सुनो:": {
+"en": false,
+"rate": null
+},
+"कौन-सी चीज़": {
+"en": false,
+"rate": null
+},
+"से शुरू होती है? सुनो:": {
+"en": false,
+"rate": null
+},
+"पहली आवाज़ पर ध्यान दो: mm": {
+"en": false,
+"rate": null
+},
+"पहली आवाज़ पर ध्यान दो:": {
+"en": false,
+"rate": null
+},
+"कौन-सी चीज़ ah से शुरू होती है? सुनो:": {
+"en": false,
+"rate": null
+},
+"पहली आवाज़ पर ध्यान दो: ah": {
+"en": false,
+"rate": null
+},
+"ah arrow! इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"mm mouse! इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"वाह! तुम तो आवाज़ों के राजा हो!": {
+"en": false,
+"rate": null
+},
+"यह लेटर कौन-सी आवाज़ बोलता है? हर आवाज़ सुनो, फिर चुनो।": {
+"en": false,
+"rate": null
+},
+"फिर से सुनो।": {
+"en": false,
+"rate": null
+},
+"यह वाली: ah इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"यह वाली: mm इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"हर पिक्चर को उसकी पहली आवाज़ वाली टोकरी में डालो।": {
+"en": false,
+"rate": null
+},
+"ABC गाना! साथ में गाओ: A to G": {
+"en": false,
+"rate": null
+},
+"A to G": {
+"en": true,
+"rate": null
+},
+"F": {
+"en": true,
+"rate": null
+},
+"G": {
+"en": true,
+"rate": null
+},
+"ABC ट्रेन! A to G. खाली डिब्बों में सही लेटर लगाओ।": {
+"en": false,
+"rate": null
+},
+"A to G.": {
+"en": true,
+"rate": null
+},
+"घर में ढूँढो: कोई चीज़ जो mm से शुरू हो! जैसे mobile. मिल गया?": {
+"en": false,
+"rate": null
+},
+"घर में ढूँढो: कोई चीज़ जो": {
+"en": false,
+"rate": null
+},
+"से शुरू हो! जैसे": {
+"en": false,
+"rate": null
+},
+"mobile.": {
+"en": true,
+"rate": null
+},
+"मिल गया?": {
+"en": false,
+"rate": null
+},
+"शाबाश! mm mobile!": {
+"en": false,
+"rate": null
+},
+"mm milk! इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"घर में \"I spy\" खेलो! मम्मी-पापा एक आवाज़ बोलेंगे, जैसे mm और तुम ऐसी चीज़ ढूँढना जो उससे शुरू हो।": {
+"en": false,
+"rate": null
+},
+"घर में \"I spy\" खेलो! मम्मी-पापा एक आवाज़ बोलेंगे, जैसे": {
+"en": false,
+"rate": null
+},
+"और तुम ऐसी चीज़ ढूँढना जो उससे शुरू हो।": {
+"en": false,
+"rate": null
+},
+"मिलो नए लेटर से: t": {
+"en": false,
+"rate": null
+},
+"t": {
+"en": true,
+"rate": null
+},
+"तुम अब t पहचानते हो, और उसकी आवाज़ भी जानते हो: tuh tuh tuh": {
+"en": false,
+"rate": null
+},
+"tuh": {
+"en": true,
+"rate": 0.7
+},
+"tomato! tuh tuh tuh": {
+"en": true,
+"rate": null
+},
+"tomato!": {
+"en": true,
+"rate": null
+},
+"tuh tomato. tomato! सुनो, शुरू में tuh": {
+"en": false,
+"rate": null
+},
+"tomato.": {
+"en": true,
+"rate": null
+},
+"अब बताओ, इनमें से tuh tomato कौन-सा है? उसे छुओ!": {
+"en": false,
+"rate": null
+},
+"tomato": {
+"en": true,
+"rate": null
+},
+"शाबाश! tuh tomato!": {
+"en": false,
+"rate": null
+},
+"सुनो: tuh tomato. लाल वाला, जिसकी चटनी बनती है!": {
+"en": false,
+"rate": null
+},
+"लाल वाला, जिसकी चटनी बनती है!": {
+"en": false,
+"rate": null
+},
+"tuh tiger. tiger! यह भी tuh से शुरू!": {
+"en": false,
+"rate": null
+},
+"tiger.": {
+"en": true,
+"rate": null
+},
+"tiger!": {
+"en": true,
+"rate": null
+},
+"tuh teddy. teddy! यह भी!": {
+"en": false,
+"rate": null
+},
+"teddy.": {
+"en": true,
+"rate": null
+},
+"teddy!": {
+"en": true,
+"rate": null
+},
+"अब देखो! tomato बन गया एक लेटर! यह है t. t बोलता है tuh": {
+"en": false,
+"rate": null
+},
+"t.": {
+"en": true,
+"rate": null
+},
+"याद रखो: t, tomato जैसा: tuh tuh tuh": {
+"en": false,
+"rate": null
+},
+"t,": {
+"en": true,
+"rate": null
+},
+"tomato! को छुओ! हर बार यह बोलेगा tuh तुम भी साथ में बोलो!": {
+"en": false,
+"rate": null
+},
+"वाह! तुमने tuh पाँच बार बोला!": {
+"en": false,
+"rate": null
+},
+"tuh tomato.": {
+"en": true,
+"rate": null
+},
+"tuh tiger.": {
+"en": true,
+"rate": null
+},
+"tuh teddy.": {
+"en": true,
+"rate": null
+},
+"tuh tap.": {
+"en": true,
+"rate": null
+},
+"tap.": {
+"en": true,
+"rate": null
+},
+"यह सब tuh से शुरू होते हैं! हर एक को छुओ और सुनो।": {
+"en": false,
+"rate": null
+},
+"सब tuh से शुरू!": {
+"en": false,
+"rate": null
+},
+"कौन-सा tuh से शुरू होता है? सुनो:": {
+"en": false,
+"rate": null
+},
+"potato": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: tuh tomato. potato.": {
+"en": false,
+"rate": null
+},
+"potato.": {
+"en": true,
+"rate": null
+},
+"tuh tomato! यह tuh से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"lion": {
+"en": true,
+"rate": null
+},
+"tiger": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: tuh tiger. lion.": {
+"en": false,
+"rate": null
+},
+"lion.": {
+"en": true,
+"rate": null
+},
+"tuh tiger! यह tuh से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"teddy": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: tuh teddy. ball.": {
+"en": false,
+"rate": null
+},
+"ball.": {
+"en": true,
+"rate": null
+},
+"tuh teddy! यह tuh से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"tap": {
+"en": true,
+"rate": null
+},
+"bucket": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: tuh tap. bucket.": {
+"en": false,
+"rate": null
+},
+"bucket.": {
+"en": true,
+"rate": null
+},
+"tuh tap! यह tuh से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"tap!": {
+"en": true,
+"rate": null
+},
+"तुम्हारे कान तो बहुत तेज़ हैं! tuh tuh tuh": {
+"en": false,
+"rate": null
+},
+"यह है लेटर t. tomato जैसा दिखता है! इसे छुओ।": {
+"en": false,
+"rate": null
+},
+"यह है t. यह बोलता है tuh": {
+"en": false,
+"rate": null
+},
+"सिर्फ़ t वाले बुलबुले फोड़ो!": {
+"en": false,
+"rate": null
+},
+"चलो t लिखें! पहले लंबी लाइन नीचे, फिर ऊपर से छोटी लाइन आर-पार। हरे गोले से शुरू करो।": {
+"en": false,
+"rate": null
+},
+"पहले लंबी लाइन नीचे, फिर ऊपर से छोटी लाइन आर-पार।": {
+"en": false,
+"rate": null
+},
+"तुमने t लिखा! शाबाश!": {
+"en": false,
+"rate": null
+},
+"डायनासोर को सिर्फ़ tuh वाली चीज़ें पसंद हैं! बाकी बंदर को दो।": {
+"en": false,
+"rate": null
+},
+"ABC गाना! साथ में गाओ: A to I": {
+"en": false,
+"rate": null
+},
+"A to I": {
+"en": true,
+"rate": null
+},
+"H": {
+"en": true,
+"rate": null
+},
+"I": {
+"en": true,
+"rate": null
+},
+"ABC ट्रेन! A to I. खाली डिब्बों में सही लेटर लगाओ।": {
+"en": false,
+"rate": null
+},
+"A to I.": {
+"en": true,
+"rate": null
+},
+"घर में tap ढूँढो! नल को इंग्लिश में tap कहते हैं। tuh से शुरू! मिल गया?": {
+"en": false,
+"rate": null
+},
+"ढूँढो! नल को इंग्लिश में": {
+"en": false,
+"rate": null
+},
+"कहते हैं।": {
+"en": false,
+"rate": null
+},
+"से शुरू! मिल गया?": {
+"en": false,
+"rate": null
+},
+"शाबाश! बोलो: tuh tap!": {
+"en": false,
+"rate": null
+},
+"कौन-सा लेटर बोलता है tuh?": {
+"en": false,
+"rate": null
+},
+"ध्यान से सुनो: tuh tuh": {
+"en": false,
+"rate": null
+},
+"यह वाला: tuh इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"यह है t यह बोलता है tuh कौन-सी पिक्चर tuh से शुरू होती है?": {
+"en": false,
+"rate": null
+},
+"tuh tomato! इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"tuh tiger! इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"सुनो। क्या यह tuh से शुरू होता है?": {
+"en": false,
+"rate": null
+},
+"tomato! को छुओ, हर बार यह बोलेगा tuh": {
+"en": false,
+"rate": null
+},
+"यह सब tuh से शुरू होते हैं! छुओ और सुनो।": {
+"en": false,
+"rate": null
+},
+"यह है t. इसे छुओ।": {
+"en": false,
+"rate": null
+},
+"चलो t लिखें! हरे गोले से शुरू करो।": {
+"en": false,
+"rate": null
+},
+"घर में tuh वाली चीज़ें ढूँढो: tap, table, tiffin! छूकर बोलो: tuh tap!": {
+"en": false,
+"rate": null
+},
+"tap, table, tiffin!": {
+"en": true,
+"rate": null
+},
+"आवाज़ मिलाओ: mm ah tuh": {
+"en": false,
+"rate": null
+},
+"तुम अब यह सब आवाज़ें अलग-अलग पहचानते हो: mm ah tuh": {
+"en": false,
+"rate": null
+},
+"t: tuh tuh tomato!": {
+"en": true,
+"rate": null
+},
+"t:": {
+"en": true,
+"rate": null
+},
+"अब बताओ, कौन बोलता है tuh? उसे छुओ!": {
+"en": false,
+"rate": null
+},
+"शाबाश! t बोलता है tuh": {
+"en": false,
+"rate": null
+},
+"सुनो: tuh tomato!": {
+"en": false,
+"rate": null
+},
+"कौन-सी चीज़ tuh से शुरू होती है? सुनो:": {
+"en": false,
+"rate": null
+},
+"पहली आवाज़ पर ध्यान दो: tuh": {
+"en": false,
+"rate": null
+},
+"tuh tap! इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"यह वाली: tuh इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"ABC गाना! साथ में गाओ: A to K": {
+"en": false,
+"rate": null
+},
+"A to K": {
+"en": true,
+"rate": null
+},
+"J": {
+"en": true,
+"rate": null
+},
+"K": {
+"en": true,
+"rate": null
+},
+"ABC ट्रेन! A to K. खाली डिब्बों में सही लेटर लगाओ।": {
+"en": false,
+"rate": null
+},
+"A to K.": {
+"en": true,
+"rate": null
+},
+"घर में ढूँढो: कोई चीज़ जो tuh से शुरू हो! जैसे tap. मिल गया?": {
+"en": false,
+"rate": null
+},
+"शाबाश! tuh tap!": {
+"en": false,
+"rate": null
+},
+"मिलो नए लेटर से: d": {
+"en": false,
+"rate": null
+},
+"d": {
+"en": true,
+"rate": null
+},
+"तुम अब d पहचानते हो, और उसकी आवाज़ भी जानते हो: duh duh duh": {
+"en": false,
+"rate": null
+},
+"duh": {
+"en": true,
+"rate": 0.7
+},
+"drum! duh duh duh": {
+"en": true,
+"rate": null
+},
+"drum!": {
+"en": true,
+"rate": null
+},
+"duh duck. duck! सुनो, शुरू में duh": {
+"en": false,
+"rate": null
+},
+"duck.": {
+"en": true,
+"rate": null
+},
+"duck!": {
+"en": true,
+"rate": null
+},
+"अब बताओ, इनमें से duh duck कौन-सा है? उसे छुओ!": {
+"en": false,
+"rate": null
+},
+"duck": {
+"en": true,
+"rate": null
+},
+"शाबाश! duh duck!": {
+"en": false,
+"rate": null
+},
+"सुनो: duh duck. क्वैक-क्वैक करने वाला!": {
+"en": false,
+"rate": null
+},
+"क्वैक-क्वैक करने वाला!": {
+"en": false,
+"rate": null
+},
+"duh door. door! यह भी duh से शुरू!": {
+"en": false,
+"rate": null
+},
+"door.": {
+"en": true,
+"rate": null
+},
+"door!": {
+"en": true,
+"rate": null
+},
+"duh drum. drum! यह भी!": {
+"en": false,
+"rate": null
+},
+"drum.": {
+"en": true,
+"rate": null
+},
+"अब देखो! drum बन गया एक लेटर! यह है d. d बोलता है duh": {
+"en": false,
+"rate": null
+},
+"drum": {
+"en": true,
+"rate": null
+},
+"d.": {
+"en": true,
+"rate": null
+},
+"याद रखो: d, drum जैसा: duh duh duh": {
+"en": false,
+"rate": null
+},
+"d,": {
+"en": true,
+"rate": null
+},
+"drum! को छुओ! हर बार यह बोलेगा duh तुम भी साथ में बोलो!": {
+"en": false,
+"rate": null
+},
+"वाह! तुमने duh पाँच बार बोला!": {
+"en": false,
+"rate": null
+},
+"duh duck.": {
+"en": true,
+"rate": null
+},
+"duh door.": {
+"en": true,
+"rate": null
+},
+"duh drum.": {
+"en": true,
+"rate": null
+},
+"duh doll.": {
+"en": true,
+"rate": null
+},
+"doll.": {
+"en": true,
+"rate": null
+},
+"यह सब duh से शुरू होते हैं! हर एक को छुओ और सुनो।": {
+"en": false,
+"rate": null
+},
+"सब duh से शुरू!": {
+"en": false,
+"rate": null
+},
+"कौन-सा duh से शुरू होता है? सुनो:": {
+"en": false,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: duh duck. moon.": {
+"en": false,
+"rate": null
+},
+"duh duck! यह duh से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"door": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: duh door. apple.": {
+"en": false,
+"rate": null
+},
+"duh door! यह duh से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: duh drum. fish.": {
+"en": false,
+"rate": null
+},
+"fish.": {
+"en": true,
+"rate": null
+},
+"duh drum! यह duh से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"doll": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: duh doll. cat.": {
+"en": false,
+"rate": null
+},
+"duh doll! यह duh से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"doll!": {
+"en": true,
+"rate": null
+},
+"तुम्हारे कान तो बहुत तेज़ हैं! duh duh duh": {
+"en": false,
+"rate": null
+},
+"यह है लेटर d. drum जैसा दिखता है! इसे छुओ।": {
+"en": false,
+"rate": null
+},
+"यह है d. यह बोलता है duh": {
+"en": false,
+"rate": null
+},
+"सिर्फ़ d वाले बुलबुले फोड़ो!": {
+"en": false,
+"rate": null
+},
+"चलो d लिखें! पहले गोल, फिर लंबी लाइन। हरे गोले से शुरू करो।": {
+"en": false,
+"rate": null
+},
+"पहले गोल, फिर लंबी लाइन।": {
+"en": false,
+"rate": null
+},
+"तुमने d लिखा! शाबाश!": {
+"en": false,
+"rate": null
+},
+"डायनासोर को सिर्फ़ duh वाली चीज़ें पसंद हैं! बाकी बंदर को दो।": {
+"en": false,
+"rate": null
+},
+"ABC गाना! साथ में गाओ: A to Z": {
+"en": false,
+"rate": null
+},
+"A to Z": {
+"en": true,
+"rate": null
+},
+"L": {
+"en": true,
+"rate": null
+},
+"M": {
+"en": true,
+"rate": null
+},
+"N": {
+"en": true,
+"rate": null
+},
+"O": {
+"en": true,
+"rate": null
+},
+"P": {
+"en": true,
+"rate": null
+},
+"Q": {
+"en": true,
+"rate": null
+},
+"R": {
+"en": true,
+"rate": null
+},
+"S": {
+"en": true,
+"rate": null
+},
+"T": {
+"en": true,
+"rate": null
+},
+"U": {
+"en": true,
+"rate": null
+},
+"V": {
+"en": true,
+"rate": null
+},
+"W": {
+"en": true,
+"rate": null
+},
+"X": {
+"en": true,
+"rate": null
+},
+"Y": {
+"en": true,
+"rate": null
+},
+"Z": {
+"en": true,
+"rate": null
+},
+"ABC ट्रेन! A to Z. खाली डिब्बों में सही लेटर लगाओ।": {
+"en": false,
+"rate": null
+},
+"A to Z.": {
+"en": true,
+"rate": null
+},
+"अब अपने घर में door ढूँढो! Door भी duh से शुरू होता है। मिल गया?": {
+"en": false,
+"rate": null
+},
+"Door": {
+"en": true,
+"rate": null
+},
+"शाबाश! उसे छूकर बोलो: duh door!": {
+"en": false,
+"rate": null
+},
+"शाबाश! उसे छूकर बोलो:": {
+"en": false,
+"rate": null
+},
+"कौन-सा लेटर बोलता है duh?": {
+"en": false,
+"rate": null
+},
+"ध्यान से सुनो: duh duh": {
+"en": false,
+"rate": null
+},
+"यह वाला: duh इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"यह है d यह बोलता है duh कौन-सी पिक्चर duh से शुरू होती है?": {
+"en": false,
+"rate": null
+},
+"duh duck! इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"duh door! इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"सुनो। क्या यह duh से शुरू होता है?": {
+"en": false,
+"rate": null
+},
+"drum! को छुओ, हर बार यह बोलेगा duh": {
+"en": false,
+"rate": null
+},
+"यह सब duh से शुरू होते हैं! छुओ और सुनो।": {
+"en": false,
+"rate": null
+},
+"यह है d. इसे छुओ।": {
+"en": false,
+"rate": null
+},
+"चलो d लिखें! हरे गोले से शुरू करो।": {
+"en": false,
+"rate": null
+},
+"घर में duh वाली चीज़ें ढूँढो: door, doll, drum! हर एक को छूकर बोलो: duh door!": {
+"en": false,
+"rate": null
+},
+"door, doll, drum!": {
+"en": true,
+"rate": null
+},
+"हर एक को छूकर बोलो:": {
+"en": false,
+"rate": null
+},
+"मिलो नए लेटर से: o": {
+"en": false,
+"rate": null
+},
+"o": {
+"en": true,
+"rate": null
+},
+"तुम अब o पहचानते हो, और उसकी आवाज़ भी जानते हो: aw aw aw": {
+"en": false,
+"rate": null
+},
+"aw": {
+"en": true,
+"rate": 0.7
+},
+"octopus! aw aw aw": {
+"en": true,
+"rate": null
+},
+"octopus!": {
+"en": true,
+"rate": null
+},
+"aw octopus. octopus! सुनो, शुरू में aw": {
+"en": false,
+"rate": null
+},
+"octopus.": {
+"en": true,
+"rate": null
+},
+"अब बताओ, इनमें से aw octopus कौन-सा है? उसे छुओ!": {
+"en": false,
+"rate": null
+},
+"octopus": {
+"en": true,
+"rate": null
+},
+"शाबाश! aw octopus!": {
+"en": false,
+"rate": null
+},
+"सुनो: aw octopus. आठ पैरों वाला!": {
+"en": false,
+"rate": null
+},
+"आठ पैरों वाला!": {
+"en": false,
+"rate": null
+},
+"aw otter. otter! यह भी aw से शुरू!": {
+"en": false,
+"rate": null
+},
+"otter.": {
+"en": true,
+"rate": null
+},
+"otter!": {
+"en": true,
+"rate": null
+},
+"aw ox. ox! यह भी!": {
+"en": false,
+"rate": null
+},
+"ox.": {
+"en": true,
+"rate": null
+},
+"ox!": {
+"en": true,
+"rate": null
+},
+"अब देखो! octopus बन गया एक लेटर! यह है o. o बोलता है aw": {
+"en": false,
+"rate": null
+},
+"o.": {
+"en": true,
+"rate": null
+},
+"याद रखो: o, octopus जैसा: aw aw aw": {
+"en": false,
+"rate": null
+},
+"o,": {
+"en": true,
+"rate": null
+},
+"octopus! को छुओ! हर बार यह बोलेगा aw तुम भी साथ में बोलो!": {
+"en": false,
+"rate": null
+},
+"वाह! तुमने aw पाँच बार बोला!": {
+"en": false,
+"rate": null
+},
+"aw octopus.": {
+"en": true,
+"rate": null
+},
+"aw otter.": {
+"en": true,
+"rate": null
+},
+"aw ox.": {
+"en": true,
+"rate": null
+},
+"aw olive.": {
+"en": true,
+"rate": null
+},
+"olive.": {
+"en": true,
+"rate": null
+},
+"यह सब aw से शुरू होते हैं! हर एक को छुओ और सुनो।": {
+"en": false,
+"rate": null
+},
+"सब aw से शुरू!": {
+"en": false,
+"rate": null
+},
+"कौन-सा aw से शुरू होता है? सुनो:": {
+"en": false,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: aw octopus. fish.": {
+"en": false,
+"rate": null
+},
+"aw octopus! यह aw से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"otter": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: aw otter. cat.": {
+"en": false,
+"rate": null
+},
+"aw otter! यह aw से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"ox": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: aw ox. duck.": {
+"en": false,
+"rate": null
+},
+"aw ox! यह aw से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"olive": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: aw olive. banana.": {
+"en": false,
+"rate": null
+},
+"aw olive! यह aw से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"olive!": {
+"en": true,
+"rate": null
+},
+"तुम्हारे कान तो बहुत तेज़ हैं! aw aw aw": {
+"en": false,
+"rate": null
+},
+"यह है लेटर o. octopus जैसा दिखता है! इसे छुओ।": {
+"en": false,
+"rate": null
+},
+"यह है o. यह बोलता है aw": {
+"en": false,
+"rate": null
+},
+"सिर्फ़ o वाले बुलबुले फोड़ो!": {
+"en": false,
+"rate": null
+},
+"चलो o लिखें! ऊपर से शुरू करके गोल घुमाओ। हरे गोले से शुरू करो।": {
+"en": false,
+"rate": null
+},
+"ऊपर से शुरू करके गोल घुमाओ।": {
+"en": false,
+"rate": null
+},
+"तुमने o लिखा! शाबाश!": {
+"en": false,
+"rate": null
+},
+"डायनासोर को सिर्फ़ aw वाली चीज़ें पसंद हैं! बाकी बंदर को दो।": {
+"en": false,
+"rate": null
+},
+"अपने घर में लाइट का बटन ढूँढो, और उसे on करो! On शुरू होता है aw से। मिल गया?": {
+"en": false,
+"rate": null
+},
+"अपने घर में लाइट का बटन ढूँढो, और उसे": {
+"en": false,
+"rate": null
+},
+"on": {
+"en": true,
+"rate": null
+},
+"On": {
+"en": true,
+"rate": null
+},
+"शुरू होता है": {
+"en": false,
+"rate": null
+},
+"से। मिल गया?": {
+"en": false,
+"rate": null
+},
+"शाबाश! बोलो: aw on!": {
+"en": false,
+"rate": null
+},
+"on!": {
+"en": true,
+"rate": null
+},
+"कौन-सा लेटर बोलता है aw?": {
+"en": false,
+"rate": null
+},
+"ध्यान से सुनो: aw aw": {
+"en": false,
+"rate": null
+},
+"यह वाला: aw इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"यह है o यह बोलता है aw कौन-सी पिक्चर aw से शुरू होती है?": {
+"en": false,
+"rate": null
+},
+"aw octopus! इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"aw otter! इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"सुनो। क्या यह aw से शुरू होता है?": {
+"en": false,
+"rate": null
+},
+"octopus! को छुओ, हर बार यह बोलेगा aw": {
+"en": false,
+"rate": null
+},
+"यह सब aw से शुरू होते हैं! छुओ और सुनो।": {
+"en": false,
+"rate": null
+},
+"यह है o. इसे छुओ।": {
+"en": false,
+"rate": null
+},
+"चलो o लिखें! हरे गोले से शुरू करो।": {
+"en": false,
+"rate": null
+},
+"घर में लाइट on और off करो, और हर बार बोलो: aw on!": {
+"en": false,
+"rate": null
+},
+"घर में लाइट": {
+"en": false,
+"rate": null
+},
+"off": {
+"en": true,
+"rate": null
+},
+"करो, और हर बार बोलो:": {
+"en": false,
+"rate": null
+},
+"मिलो नए लेटर से: g": {
+"en": false,
+"rate": null
+},
+"g": {
+"en": true,
+"rate": null
+},
+"तुम अब g पहचानते हो, और उसकी आवाज़ भी जानते हो: guh guh guh": {
+"en": false,
+"rate": null
+},
+"guh": {
+"en": true,
+"rate": 0.7
+},
+"goat! guh guh guh": {
+"en": true,
+"rate": null
+},
+"goat!": {
+"en": true,
+"rate": null
+},
+"guh goat. goat! सुनो, शुरू में guh": {
+"en": false,
+"rate": null
+},
+"goat.": {
+"en": true,
+"rate": null
+},
+"अब बताओ, इनमें से guh goat कौन-सा है? उसे छुओ!": {
+"en": false,
+"rate": null
+},
+"goat": {
+"en": true,
+"rate": null
+},
+"शाबाश! guh goat!": {
+"en": false,
+"rate": null
+},
+"सुनो: guh goat. में-में करने वाली!": {
+"en": false,
+"rate": null
+},
+"में-में करने वाली!": {
+"en": false,
+"rate": null
+},
+"guh gift. gift! यह भी guh से शुरू!": {
+"en": false,
+"rate": null
+},
+"gift.": {
+"en": true,
+"rate": null
+},
+"gift!": {
+"en": true,
+"rate": null
+},
+"guh grapes. grapes! यह भी!": {
+"en": false,
+"rate": null
+},
+"grapes.": {
+"en": true,
+"rate": null
+},
+"grapes!": {
+"en": true,
+"rate": null
+},
+"अब देखो! goat बन गया एक लेटर! यह है g. g बोलता है guh": {
+"en": false,
+"rate": null
+},
+"g.": {
+"en": true,
+"rate": null
+},
+"याद रखो: g, goat जैसा: guh guh guh": {
+"en": false,
+"rate": null
+},
+"g,": {
+"en": true,
+"rate": null
+},
+"goat! को छुओ! हर बार यह बोलेगा guh तुम भी साथ में बोलो!": {
+"en": false,
+"rate": null
+},
+"वाह! तुमने guh पाँच बार बोला!": {
+"en": false,
+"rate": null
+},
+"guh goat.": {
+"en": true,
+"rate": null
+},
+"guh gift.": {
+"en": true,
+"rate": null
+},
+"guh grapes.": {
+"en": true,
+"rate": null
+},
+"guh guitar.": {
+"en": true,
+"rate": null
+},
+"guitar.": {
+"en": true,
+"rate": null
+},
+"यह सब guh से शुरू होते हैं! हर एक को छुओ और सुनो।": {
+"en": false,
+"rate": null
+},
+"सब guh से शुरू!": {
+"en": false,
+"rate": null
+},
+"कौन-सा guh से शुरू होता है? सुनो:": {
+"en": false,
+"rate": null
+},
+"cow": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: guh goat. cow.": {
+"en": false,
+"rate": null
+},
+"cow.": {
+"en": true,
+"rate": null
+},
+"guh goat! यह guh से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"gift": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: guh gift. teddy.": {
+"en": false,
+"rate": null
+},
+"guh gift! यह guh से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"grapes": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: guh grapes. banana.": {
+"en": false,
+"rate": null
+},
+"guh grapes! यह guh से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"guitar": {
+"en": true,
+"rate": null
+},
+"ध्यान से सुनो, पहली आवाज़: guh guitar. drum.": {
+"en": false,
+"rate": null
+},
+"guh guitar! यह guh से शुरू होता है। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"guitar!": {
+"en": true,
+"rate": null
+},
+"तुम्हारे कान तो बहुत तेज़ हैं! guh guh guh": {
+"en": false,
+"rate": null
+},
+"यह है लेटर g. goat जैसा दिखता है! इसे छुओ।": {
+"en": false,
+"rate": null
+},
+"यह है g. यह बोलता है guh": {
+"en": false,
+"rate": null
+},
+"सिर्फ़ g वाले बुलबुले फोड़ो!": {
+"en": false,
+"rate": null
+},
+"चलो g लिखें! पहले गोल, फिर नीचे लाइन, और नीचे से मोड़ो। हरे गोले से शुरू करो।": {
+"en": false,
+"rate": null
+},
+"पहले गोल, फिर नीचे लाइन, और नीचे से मोड़ो।": {
+"en": false,
+"rate": null
+},
+"तुमने g लिखा! शाबाश!": {
+"en": false,
+"rate": null
+},
+"डायनासोर को सिर्फ़ guh वाली चीज़ें पसंद हैं! बाकी बंदर को दो।": {
+"en": false,
+"rate": null
+},
+"अपने घर में एक glass ढूँढो! Glass शुरू होता है guh से। मिल गया?": {
+"en": false,
+"rate": null
+},
+"अपने घर में एक": {
+"en": false,
+"rate": null
+},
+"glass": {
+"en": true,
+"rate": null
+},
+"Glass": {
+"en": true,
+"rate": null
+},
+"शाबाश! बोलो: guh glass!": {
+"en": false,
+"rate": null
+},
+"glass!": {
+"en": true,
+"rate": null
+},
+"कौन-सा लेटर बोलता है guh?": {
+"en": false,
+"rate": null
+},
+"ध्यान से सुनो: guh guh": {
+"en": false,
+"rate": null
+},
+"यह वाला: guh इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"यह है g यह बोलता है guh कौन-सी पिक्चर guh से शुरू होती है?": {
+"en": false,
+"rate": null
+},
+"guh goat! इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"guh gift! इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"सुनो। क्या यह guh से शुरू होता है?": {
+"en": false,
+"rate": null
+},
+"goat! को छुओ, हर बार यह बोलेगा guh": {
+"en": false,
+"rate": null
+},
+"यह सब guh से शुरू होते हैं! छुओ और सुनो।": {
+"en": false,
+"rate": null
+},
+"यह है g. इसे छुओ।": {
+"en": false,
+"rate": null
+},
+"चलो g लिखें! हरे गोले से शुरू करो।": {
+"en": false,
+"rate": null
+},
+"घर में guh वाली चीज़ें ढूँढो: glass, gate! छूकर बोलो: guh glass!": {
+"en": false,
+"rate": null
+},
+"glass, gate!": {
+"en": true,
+"rate": null
+},
+"परी को नई पतंग मिली!": {
+"en": false,
+"rate": null
+},
+"परी को कैसा लग रहा है? परी खुश है! चेहरा मुस्कुरा रहा है।": {
+"en": false,
+"rate": null
+},
+"अरे! डोर टूट गई, और पतंग उड़ गई।": {
+"en": false,
+"rate": null
+},
+"अब परी उदास है। आँखों में आँसू हैं।": {
+"en": false,
+"rate": null
+},
+"दादी ने परी को गले लगाया। परी को थोड़ा अच्छा लगा।": {
+"en": false,
+"rate": null
+},
+"परी को पतंग मिली, तब वो कैसी थी? खुश वाला चेहरा छुओ।": {
+"en": false,
+"rate": null
+},
+"गोलू को तोहफ़ा मिला। गोलू को कैसा लग रहा है?": {
+"en": false,
+"rate": null
+},
+"मोती की आइसक्रीम गिर गई। उसे कैसा लग रहा है?": {
+"en": false,
+"rate": null
+},
+"हर बात को सही चेहरे से मिलाओ।": {
+"en": false,
+"rate": null
+},
+"परी ने ड्रॉइंग बनाई, सबने तारीफ़ की। परी को कैसा लगा?": {
+"en": false,
+"rate": null
+},
+"बारिश हो रही है। गोलू बाहर खेल नहीं सकता। गोलू को कैसा लगा?": {
+"en": false,
+"rate": null
+},
+"परी उदास क्यों थी?": {
+"en": false,
+"rate": null
+},
+"पतंग उड़ गई": {
+"en": false,
+"rate": null
+},
+"तोहफ़ा मिला": {
+"en": false,
+"rate": null
+},
+"आइसक्रीम मिली": {
+"en": false,
+"rate": null
+},
+"बारिश में गोलू बाहर नहीं खेल सकता। गोलू को कैसा लगा?": {
+"en": false,
+"rate": null
+},
+"खुश वाला चेहरा छुओ।": {
+"en": false,
+"rate": null
+},
+"आज रात खाने पर सब बताएँगे: आज कब खुश हुए, और कब उदास?": {
+"en": false,
+"rate": null
+},
+"उदास वाला चेहरा छुओ।": {
+"en": false,
+"rate": null
+},
+"गोलू की गेंद खो गई। गोलू उदास है।": {
+"en": false,
+"rate": null
+},
+"गोलू ने मम्मी को बताया: मेरी गेंद खो गई, मैं उदास हूँ।": {
+"en": false,
+"rate": null
+},
+"मम्मी ने गोलू को गले लगाया। फिर दोनों ने मिलकर गेंद ढूँढी।": {
+"en": false,
+"rate": null
+},
+"गेंद मिल गई! जब उदास हो, तो किसी अपने को बताओ, गले लगो, या अपना फ़ेवरेट खिलौना लो।": {
+"en": false,
+"rate": null
+},
+"उदास हो तो क्या करें? दो अच्छे काम चुनो।": {
+"en": false,
+"rate": null
+},
+"गले लगना": {
+"en": false,
+"rate": null
+},
+"मम्मी को बताना": {
+"en": false,
+"rate": null
+},
+"छुपकर अकेले बैठे रहना": {
+"en": false,
+"rate": null
+},
+"गले लगना और बताना। इन्हें छुओ!": {
+"en": false,
+"rate": null
+},
+"परी की ड्रॉइंग फट गई। परी क्या करे?": {
+"en": false,
+"rate": null
+},
+"दादी को बताए": {
+"en": false,
+"rate": null
+},
+"सब कुछ फेंक दे": {
+"en": false,
+"rate": null
+},
+"किसी से बात न करे": {
+"en": false,
+"rate": null
+},
+"गोलू का दोस्त चला गया, गोलू उदास है। गोलू क्या करे?": {
+"en": false,
+"rate": null
+},
+"चुपचाप टीवी देखता रहे": {
+"en": false,
+"rate": null
+},
+"मम्मी से गले लगे": {
+"en": false,
+"rate": null
+},
+"जब तुम उदास हो, तो किसे बता सकते हो?": {
+"en": false,
+"rate": null
+},
+"हाँ! अपने किसी भी बड़े को बता सकते हो।": {
+"en": false,
+"rate": null
+},
+"मोती को अपना खिलौना नहीं मिल रहा। मोती क्या करे?": {
+"en": false,
+"rate": null
+},
+"मदद माँगे": {
+"en": false,
+"rate": null
+},
+"रोता ही रहे": {
+"en": false,
+"rate": null
+},
+"मम्मी-पापा के साथ एक इशारा तय करो। जब उदास हो, वो इशारा करोगे, और वो गले लगाएँगे!": {
+"en": false,
+"rate": null
+},
+"तुम्हारा शरीर तुम्हारा है।": {
+"en": false,
+"rate": null
+},
+"अगर कोई ऐसे छुए जो अच्छा न लगे, तो ज़ोर से बोलो: नहीं!": {
+"en": false,
+"rate": null
+},
+"वहाँ से चले जाओ।": {
+"en": false,
+"rate": null
+},
+"और मम्मी-पापा या किसी भरोसे वाले बड़े को ज़रूर बताओ। इसमें तुम्हारी कोई गलती नहीं होती।": {
+"en": false,
+"rate": null
+},
+"अगर कुछ अच्छा न लगे, तो तुम क्या बोलोगे?": {
+"en": false,
+"rate": null
+},
+"नहीं!": {
+"en": false,
+"rate": null
+},
+"चुप रहूँगा": {
+"en": false,
+"rate": null
+},
+"किसे बता सकते हो?": {
+"en": false,
+"rate": null
+},
+"हाँ! मम्मी, पापा, या टीचर, किसी भी भरोसे वाले बड़े को।": {
+"en": false,
+"rate": null
+},
+"पहले क्या, फिर क्या? एक के बाद एक छुओ।": {
+"en": false,
+"rate": null
+},
+"नहीं बोलो": {
+"en": false,
+"rate": null
+},
+"चले जाओ": {
+"en": false,
+"rate": null
+},
+"बताओ": {
+"en": false,
+"rate": null
+},
+"अगर कोई कहे \"यह राज़ है, किसी को मत बताना\", तो?": {
+"en": false,
+"rate": null
+},
+"फिर भी मम्मी-पापा को बताऊँगा": {
+"en": false,
+"rate": null
+},
+"किसी को नहीं बताऊँगा": {
+"en": false,
+"rate": null
+},
+"मम्मी-पापा तुमसे बात करेंगे कि कौन-सा छूना अच्छा है, और कौन-सा नहीं।": {
+"en": false,
+"rate": null
+},
+"गोलू और परी कटोरियों का टावर बना रहे हैं।": {
+"en": false,
+"rate": null
+},
+"धड़ाम! टावर गिर गया।": {
+"en": false,
+"rate": null
+},
+"गोलू को गुस्सा आया।": {
+"en": false,
+"rate": null
+},
+"गुस्से में चेहरा गरम और लाल हो जाता है, मुट्ठी टाइट हो जाती है, और साँस तेज़ चलती है।": {
+"en": false,
+"rate": null
+},
+"गुस्से वाला चेहरा दिखाओ।": {
+"en": false,
+"rate": null
+},
+"गुस्से में क्या होता है? दो चीज़ें छुओ।": {
+"en": false,
+"rate": null
+},
+"मुट्ठी टाइट": {
+"en": false,
+"rate": null
+},
+"चेहरा लाल": {
+"en": false,
+"rate": null
+},
+"नींद आना": {
+"en": false,
+"rate": null
+},
+"मुट्ठी टाइट और चेहरा लाल। इन्हें छुओ!": {
+"en": false,
+"rate": null
+},
+"गोलू को गुस्सा क्यों आया?": {
+"en": false,
+"rate": null
+},
+"टावर गिर गया": {
+"en": false,
+"rate": null
+},
+"मोती ने परी की रोटी छीन ली। परी को कैसा लगा?": {
+"en": false,
+"rate": null
+},
+"गुस्से वाला चेहरा कौन-सा है?": {
+"en": false,
+"rate": null
+},
+"गुस्से में हाथ कैसे हो जाते हैं?": {
+"en": false,
+"rate": null
+},
+"हाथ हिलाना": {
+"en": false,
+"rate": null
+},
+"ताली": {
+"en": false,
+"rate": null
+},
+"मम्मी-पापा के साथ बात करो: तुम्हें कब गुस्सा आता है? पहले मम्मी-पापा बताएँगे!": {
+"en": false,
+"rate": null
+},
+"गुस्से वाला चेहरा छुओ।": {
+"en": false,
+"rate": null
+},
+"टावर फिर गिर गया। गोलू की मुट्ठी टाइट हो गई।": {
+"en": false,
+"rate": null
+},
+"दादी बोलीं: गोलू, ट्रैफ़िक लाइट याद करो!": {
+"en": false,
+"rate": null
+},
+"लाल बत्ती: रुको। कुछ मत करो।": {
+"en": false,
+"rate": null
+},
+"पीली बत्ती: तीन लंबी साँस। अंदर… बाहर…": {
+"en": false,
+"rate": null
+},
+"हरी बत्ती: बताओ क्या हुआ।": {
+"en": false,
+"rate": null
+},
+"गोलू बोला: मुझे गुस्सा आया क्योंकि टावर गिर गया।": {
+"en": false,
+"rate": null
+},
+"परी बोली: सॉरी गोलू। चलो फिर से बनाते हैं। और दोनों ने मिलकर टावर फिर से बनाया!": {
+"en": false,
+"rate": null
+},
+"पहले कौन-सी बत्ती? एक के बाद एक छुओ।": {
+"en": false,
+"rate": null
+},
+"लाल: रुको": {
+"en": false,
+"rate": null
+},
+"पीली: साँस लो": {
+"en": false,
+"rate": null
+},
+"हरी: बताओ": {
+"en": false,
+"rate": null
+},
+"पीली बत्ती! मेरे साथ तीन लंबी साँस लो।": {
+"en": false,
+"rate": null
+},
+"हर बत्ती को उसके काम से मिलाओ।": {
+"en": false,
+"rate": null
+},
+"मोती ने परी की रोटी छीन ली। परी की मुट्ठी टाइट हो गई। अब परी क्या करे?": {
+"en": false,
+"rate": null
+},
+"रुककर साँस ले": {
+"en": false,
+"rate": null
+},
+"रोटी छीन ले": {
+"en": false,
+"rate": null
+},
+"रोते हुए भाग जाए": {
+"en": false,
+"rate": null
+},
+"ट्रैफ़िक लाइट की बत्तियाँ एक के बाद एक छुओ।": {
+"en": false,
+"rate": null
+},
+"पीली बत्ती पर क्या करते हैं?": {
+"en": false,
+"rate": null
+},
+"पहले लाल, फिर पीली। एक के बाद एक छुओ।": {
+"en": false,
+"rate": null
+},
+"परी की मुट्ठी टाइट हो गई। अब परी क्या करे?": {
+"en": false,
+"rate": null
+},
+"पहले लाल, फिर पीली।": {
+"en": false,
+"rate": null
+},
+"लाल बत्ती पर क्या करते हैं?": {
+"en": false,
+"rate": null
+},
+"मम्मी-पापा के साथ लाल, पीला, हरा कागज़ ढूँढो। जब गुस्सा आए, सब मिलकर बोलो: लाल बत्ती!": {
+"en": false,
+"rate": null
+},
+"zero": {
+"en": true,
+"rate": null
+},
+"six": {
+"en": true,
+"rate": null
+},
+"seven": {
+"en": true,
+"rate": null
+},
+"eight": {
+"en": true,
+"rate": null
+},
+"nine": {
+"en": true,
+"rate": null
+},
+"ten": {
+"en": true,
+"rate": null
+},
+"eleven": {
+"en": true,
+"rate": null
+},
+"twelve": {
+"en": true,
+"rate": null
+},
+"thirteen": {
+"en": true,
+"rate": null
+},
+"fourteen": {
+"en": true,
+"rate": null
+},
+"fifteen": {
+"en": true,
+"rate": null
+},
+"sixteen": {
+"en": true,
+"rate": null
+},
+"seventeen": {
+"en": true,
+"rate": null
+},
+"eighteen": {
+"en": true,
+"rate": null
+},
+"nineteen": {
+"en": true,
+"rate": null
+},
+"twenty": {
+"en": true,
+"rate": null
+},
+"अब तुम्हारी बारी!": {
+"en": false,
+"rate": null
+},
+"पेंट का खेल! रंग को उठाओ और चीज़ पर ले जाओ। टमाटर को red करो!": {
+"en": false,
+"rate": null
+},
+"अब तुम्हारी मर्ज़ी! जो रंग चाहो, लगाओ।": {
+"en": false,
+"rate": null
+},
+"corn": {
+"en": true,
+"rate": null
+},
+"lemon": {
+"en": true,
+"rate": null
+},
+"अब तुम खुद करो!": {
+"en": false,
+"rate": null
+},
+"। डिब्बा भर गया!": {
+"en": false,
+"rate": null
+},
+"चलो खेलें!": {
+"en": false,
+"rate": null
+},
+"नमस्ते! मैं मिट्ठू!": {
+"en": false,
+"rate": null
+},
+"नमस्ते {naam}! अपना एक दोस्त चुनो। जो सबसे अच्छा लगे, उसे छुओ!": {
+"en": false,
+"rate": null
+},
+"नमस्ते {naam}! याद है? मुझे छुओ, दो मिनट का खेल!": {
+"en": false,
+"rate": null
+},
+"नमस्ते {naam}! कौन-सी किताब खोलें? उछलने वाली छुओ!": {
+"en": false,
+"rate": null
+},
+"चलो खेलें! ": {
+"en": false,
+"rate": null
+},
+"आज बहुत अच्छा खेला {naam}! अब फ़ोन मम्मी-पापा को दो।": {
+"en": false,
+"rate": null
+},
+"यह खेल खोलने के लिए पहले उसका वाला खेल खेलो!": {
+"en": false,
+"rate": null
+},
+"वेलकम! यह है खेल घर। जितना मन, उतना खेलो।": {
+"en": false,
+"rate": null
+},
+"यह वाला खेल खेलो, और स्टिकर पाओ!": {
+"en": false,
+"rate": null
+},
+"मिट्ठू थक गया! चलो, खिड़की से दूर तक देखो। अब दस बार कूदो! और हाथ ऊपर करके स्ट्रेच करो।": {
+"en": false,
+"rate": null
+},
+"आज का खेल पूरा हुआ {naam}! कल फिर मिलेंगे।": {
+"en": false,
+"rate": null
+},
+"नमस्ते! मैं मिट्ठू हूँ।": {
+"en": false,
+"rate": null
+},
+"Hello! I am Mitthu.": {
+"en": true,
+"rate": null
+},
+"कितने?": {
+"en": false,
+"rate": null
+},
+"वाह! और खेलना है?": {
+"en": false,
+"rate": null
+},
+"कोई बात नहीं, चलो आगे।": {
+"en": false,
+"rate": null
+},
+"फिर से सोचो।": {
+"en": false,
+"rate": null
+},
+"हर एक को एक बार छुओ।": {
+"en": false,
+"rate": null
+},
+"हर एक को छूकर गिनो।": {
+"en": false,
+"rate": null
+},
+"आखिरी नंबर कौन-सा बोला था?": {
+"en": false,
+"rate": null
+},
+"आखिरी नंबर था": {
+"en": false,
+"rate": null
+},
+"ध्यान से देखो… झट से बताना कितने!": {
+"en": false,
+"rate": null
+},
+"कितने थे?": {
+"en": false,
+"rate": null
+},
+"फिर से देखो।": {
+"en": false,
+"rate": null
+},
+"देखो,": {
+"en": false,
+"rate": null
+},
+"जोड़ी मिलाओ।": {
+"en": false,
+"rate": null
+},
+"अच्छी कोशिश! चलो आगे।": {
+"en": false,
+"rate": null
+},
+"हरे गोले से शुरू करो, और लाइन के ऊपर-ऊपर चलो।": {
+"en": false,
+"rate": null
+},
+"देखो, मिट्ठू दिखाता है।": {
+"en": false,
+"rate": null
+},
+"अब तुम करो।": {
+"en": false,
+"rate": null
+},
+"चलो लिखें!": {
+"en": false,
+"rate": null
+},
+"अब तुम्हारी बारी। हरे गोले से शुरू करो।": {
+"en": false,
+"rate": null
+},
+"सुनो, और हर टुकड़े पर ढोल बजाओ!": {
+"en": false,
+"rate": null
+},
+"कितनी ताली?": {
+"en": false,
+"rate": null
+},
+"ताली। इसे छुओ!": {
+"en": false,
+"rate": null
+},
+"मेरे साथ साँस लो।": {
+"en": false,
+"rate": null
+},
+"अंदर…": {
+"en": false,
+"rate": null
+},
+"बाहर…": {
+"en": false,
+"rate": null
+},
+"शाबाश! अब मन शांत है।": {
+"en": false,
+"rate": null
+},
+"फिर से सोचो!": {
+"en": false,
+"rate": null
+},
+"हर लेटर को छुओ, और उसकी आवाज़ सुनो।": {
+"en": false,
+"rate": null
+},
+"अब इंजन दबाओ! आवाज़ें जुड़ जाएँगी।": {
+"en": false,
+"rate": null
+},
+"वाह! तुम तो कमाल हो!": {
+"en": false,
+"rate": null
+},
+"पूरी सड़क तक खींचो! 🏁": {
+"en": false,
+"rate": null
+},
+"गाड़ी को झंडे तक खींचो, और आवाज़ें सुनो!": {
+"en": false,
+"rate": null
+},
+"अब एक और आवाज़ जुड़ी! फिर से खींचो।": {
+"en": false,
+"rate": null
+},
+"जल्दी से बोलो:": {
+"en": false,
+"rate": null
+},
+"तुमने क्या पढ़ा? उसकी पिक्चर छुओ।": {
+"en": false,
+"rate": null
+},
+"देखो, गाड़ी धीरे-धीरे चलेगी:": {
+"en": false,
+"rate": null
+},
+"ABC ट्रेन! खाली डिब्बों में सही लेटर लगाओ।": {
+"en": false,
+"rate": null
+},
+"रुको! घर जाना है, या और खेलें?": {
+"en": false,
+"rate": null
+},
+"शाबाश {naam}! ": {
+"en": false,
+"rate": null
+},
+"और देखो, नया स्टिकर!": {
+"en": false,
+"rate": null
+},
+"अच्छी कोशिश {naam}! अगली बार हम थोड़ा आसान खेलेंगे।": {
+"en": false,
+"rate": null
+},
+"शाबाश! तुम्हें सब याद है।": {
+"en": false,
+"rate": null
+},
+"ऐसे! अब हरा बटन दबाओ।": {
+"en": false,
+"rate": null
+},
+"। चाहिए सिर्फ़": {
+"en": false,
+"rate": null
+},
+"। कुछ वापस करो।": {
+"en": false,
+"rate": null
+},
+"। चाहिए": {
+"en": false,
+"rate": null
+},
+"। और रखो!": {
+"en": false,
+"rate": null
+},
+"हैं। चाहिए": {
+"en": false,
+"rate": null
+},
+"। छोटे बटन से एक उंगली नीचे करो।": {
+"en": false,
+"rate": null
+},
+"। हाथ छूकर और उंगली उठाओ!": {
+"en": false,
+"rate": null
+},
+"फिर से सुनो और गिनो।": {
+"en": false,
+"rate": null
+},
+"मिट्ठू के साथ गिनो!": {
+"en": false,
+"rate": null
+},
+"मिट्ठू ढोल बजाएगा। ध्यान से सुनो और गिनो!": {
+"en": false,
+"rate": null
+},
+"अब तुम बजाओ, उतनी ही बार! फिर हरा बटन।": {
+"en": false,
+"rate": null
+},
+"रंग को उठाओ और यहाँ ले आओ!": {
+"en": false,
+"rate": null
+},
+"कोई बात नहीं।": {
+"en": false,
+"rate": null
+},
+"है।": {
+"en": false,
+"rate": null
+},
+"। इसे उठाओ और चीज़ पर ले जाओ!": {
+"en": false,
+"rate": null
+},
+"पहले": {
+"en": false,
+"rate": null
+},
+"डालो!": {
+"en": false,
+"rate": null
+},
+"से बना": {
+"en": false,
+"rate": null
+},
+"चलो, रंग मिलाते हैं!": {
+"en": false,
+"rate": null
+},
+"। इसे उठाओ और यहाँ ले आओ!": {
+"en": false,
+"rate": null
+},
+"? नहीं!": {
+"en": false,
+"rate": null
+},
+"मिट्ठू कहता है:": {
+"en": false,
+"rate": null
+},
+"खेल: मिट्ठू कहता है! जो बोले, अपने शरीर पर करो। फिर हरा बटन।": {
+"en": false,
+"rate": null
+},
+"हाँ, सही!": {
+"en": false,
+"rate": null
+},
+"एकदम सही!": {
+"en": false,
+"rate": null
+},
+"शाबाश {naam}! तुमने सीखा: red और yellow!": {
+"en": false,
+"rate": null
+},
+"शाबाश {naam}!": {
+"en": false,
+"rate": null
+},
+"पहले blue डालो!": {
+"en": false,
+"rate": null
+},
+"अब yellow डालो!": {
+"en": false,
+"rate": null
+},
+"वाह! blue और yellow से बना green!": {
+"en": false,
+"rate": null
+},
+"पेंट का खेल! रंग को उठाओ और चीज़ पर ले जाओ। व्हेल को blue करो!": {
+"en": false,
+"rate": null
+},
+"whale": {
+"en": true,
+"rate": null
+},
+"water": {
+"en": true,
+"rate": null
+},
+"cap": {
+"en": true,
+"rate": null
+},
+"शाबाश {naam}! तुमने सीखा: blue और green!": {
+"en": false,
+"rate": null
+},
+"पेंट का खेल! रंग को उठाओ और चीज़ पर ले जाओ। बिल्ली को black करो!": {
+"en": false,
+"rate": null
+},
+"शाबाश {naam}! अब तुम छह रंग जानते हो!": {
+"en": false,
+"rate": null
+},
+"अब तुम छह रंग जानते हो!": {
+"en": false,
+"rate": null
+},
+"परी की दीवार पर फ़ोटो लगाते हैं! फ़ोटो उठाओ और खाली फ्रेम में ले जाओ। फ़ोटो में mother को लगाओ!": {
+"en": false,
+"rate": null
+},
+"mother!": {
+"en": false,
+"rate": null
+},
+"father!": {
+"en": false,
+"rate": null
+},
+"grandmother!": {
+"en": false,
+"rate": null
+},
+"grandfather!": {
+"en": false,
+"rate": null
+},
+"sister!": {
+"en": false,
+"rate": null
+},
+"शाबाश {naam}! तुमने परिवार के नाम इंग्लिश में सीखे!": {
+"en": false,
+"rate": null
+},
+"तुमने परिवार के नाम इंग्लिश में सीखे!": {
+"en": false,
+"rate": null
+},
+"चलो चेहरा बनाते हैं! हर चीज़ को उठाओ और चेहरे पर लगाओ। Eyes लगाओ!": {
+"en": false,
+"rate": null
+},
+"nose!": {
+"en": false,
+"rate": null
+},
+"mouth!": {
+"en": false,
+"rate": null
+},
+"ears!": {
+"en": false,
+"rate": null
+},
+"मिट्ठू कहता है: Touch your nose!": {
+"en": false,
+"rate": null
+},
+"मिट्ठू कहता है: Touch your eyes!": {
+"en": false,
+"rate": null
+},
+"मिट्ठू कहता है: Touch your ears!": {
+"en": false,
+"rate": null
+},
+"मिट्ठू कहता है: Touch your mouth!": {
+"en": false,
+"rate": null
+},
+"शाबाश {naam}! तुमने सीखे: eyes, ears, nose, mouth!": {
+"en": false,
+"rate": null
+},
+"शाबाश {naam}! तुम अब two जानते हो! देखते ही पहचानते हो, और उंगलियों पर दिखाते हो।": {
+"en": false,
+"rate": null
+},
+"शाबाश {naam}! तुम अब three जानते हो! देखते ही पहचानते हो, और उंगलियों पर दिखाते हो।": {
+"en": false,
+"rate": null
+},
+"शाबाश {naam}! तुम one, two और three में फ़र्क पहचानते हो!": {
+"en": false,
+"rate": null
+},
+"शाबाश {naam}! तुमने one, two, three लिखे हुए पहचाने!": {
+"en": false,
+"rate": null
+},
+"शाबाश {naam}! तुमने one, two, three लिखना सीखा!": {
+"en": false,
+"rate": null
+},
+"शाबाश {naam}! तुम अब m पहचानते हो, और उसकी आवाज़ भी जानते हो: mm mm mm": {
+"en": false,
+"rate": null
+},
+"मिट्ठू के साथ बोलो! हर तस्वीर को छुओ। This is…": {
+"en": false,
+"rate": null
+},
+"मिट्ठू के साथ बोलो! हर तस्वीर को छुओ।": {
+"en": false,
+"rate": null
+},
+"This is…": {
+"en": true,
+"rate": null
+},
+"This is a mango.": {
+"en": true,
+"rate": null
+},
+"This is a mouse.": {
+"en": true,
+"rate": null
+},
+"This is the moon.": {
+"en": true,
+"rate": null
+},
+"Show me the mangoes.": {
+"en": true,
+"rate": null
+},
+"फिर से सुनो: the mangoes": {
+"en": false,
+"rate": null
+},
+"फिर से सुनो:": {
+"en": false,
+"rate": null
+},
+"the mangoes": {
+"en": true,
+"rate": null
+},
+"Yes! The mangoes.": {
+"en": true,
+"rate": null
+},
+"This is an apple.": {
+"en": true,
+"rate": null
+},
+"This is an ant.": {
+"en": true,
+"rate": null
+},
+"This is an arrow.": {
+"en": true,
+"rate": null
+},
+"Show me an apple.": {
+"en": true,
+"rate": null
+},
+"फिर से सुनो: an apple": {
+"en": false,
+"rate": null
+},
+"an apple": {
+"en": true,
+"rate": null
+},
+"Yes! An apple.": {
+"en": true,
+"rate": null
+},
+"Show me the ants.": {
+"en": true,
+"rate": null
+},
+"फिर से सुनो: the ants": {
+"en": false,
+"rate": null
+},
+"the ants": {
+"en": true,
+"rate": null
+},
+"Yes! The ants.": {
+"en": true,
+"rate": null
+},
+"This is a tomato.": {
+"en": true,
+"rate": null
+},
+"This is a tiger.": {
+"en": true,
+"rate": null
+},
+"This is a teddy.": {
+"en": true,
+"rate": null
+},
+"Show me a tomato.": {
+"en": true,
+"rate": null
+},
+"फिर से सुनो: a tomato": {
+"en": false,
+"rate": null
+},
+"a tomato": {
+"en": true,
+"rate": null
+},
+"Yes! A tomato.": {
+"en": true,
+"rate": null
+},
+"Show me the teddies.": {
+"en": true,
+"rate": null
+},
+"फिर से सुनो: the teddies": {
+"en": false,
+"rate": null
+},
+"the teddies": {
+"en": true,
+"rate": null
+},
+"Yes! The teddies.": {
+"en": true,
+"rate": null
+},
+"मिट्ठू के साथ बोलो! हर तस्वीर को छुओ। I can…": {
+"en": false,
+"rate": null
+},
+"I can…": {
+"en": true,
+"rate": null
+},
+"I can jump!": {
+"en": true,
+"rate": null
+},
+"I can run!": {
+"en": true,
+"rate": null
+},
+"I can swim!": {
+"en": true,
+"rate": null
+},
+"The duck is on the box. कौन-सी तस्वीर?": {
+"en": false,
+"rate": null
+},
+"The duck is on the box.": {
+"en": true,
+"rate": null
+},
+"कौन-सी तस्वीर?": {
+"en": false,
+"rate": null
+},
+"फिर से सुनो: on the box": {
+"en": false,
+"rate": null
+},
+"on the box": {
+"en": true,
+"rate": null
+},
+"Yes! The duck is on the box.": {
+"en": true,
+"rate": null
+},
+"I can fly!": {
+"en": true,
+"rate": null
+},
+"The octopus is in the box. कौन-सी तस्वीर?": {
+"en": false,
+"rate": null
+},
+"The octopus is in the box.": {
+"en": true,
+"rate": null
+},
+"फिर से सुनो: in the box": {
+"en": false,
+"rate": null
+},
+"in the box": {
+"en": true,
+"rate": null
+},
+"Yes! The octopus is in the box.": {
+"en": true,
+"rate": null
+},
+"The goat is under the box. कौन-सी तस्वीर?": {
+"en": false,
+"rate": null
+},
+"The goat is under the box.": {
+"en": true,
+"rate": null
+},
+"फिर से सुनो: under the box": {
+"en": false,
+"rate": null
+},
+"under the box": {
+"en": true,
+"rate": null
+},
+"Yes! The goat is under the box.": {
+"en": true,
+"rate": null
+},
+"अब सब एक साथ!": {
+"en": false,
+"rate": null
+},
+"अरे बाप रे! चिंटू ने दादी के सारे fruits गिरा दिए!": {
+"en": false,
+"rate": null
+},
+"दादी आने वाली हैं। {naam}, जल्दी! Red टोकरी, yellow टोकरी। मेरी help करोगे?": {
+"en": false,
+"rate": null
+},
+"देखो, tomato। Tomato red है। Red — मतलब लाल — red!": {
+"en": false,
+"rate": null
+},
+"Chilli भी red। Apple भी red। Red टोकरी में!": {
+"en": false,
+"rate": null
+},
+"अब यह, banana। Banana yellow है। Yellow — मतलब पीला — yellow!": {
+"en": false,
+"rate": null
+},
+"Flower yellow, lemon yellow। अरे चिंटू! Tomato yellow है? नहीं! Tomato red है!": {
+"en": false,
+"rate": null
+},
+"{naam}, चिंटू को पकड़ो! Red वाला balloon कौन-सा है? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! Balloon red है। Red!": {
+"en": false,
+"rate": null
+},
+"यह balloon yellow है। Red वाला ढूँढो — लाल वाला!": {
+"en": false,
+"rate": null
+},
+"शाबाश! Red टोकरी, yellow टोकरी। Red! Yellow! कल चिंटू कौन-से रंग चुराएगा? Blue? Green?": {
+"en": false,
+"rate": null
+},
+"अरे! आसमान grey, पत्ते grey! चिंटू ने सारे रंग चुरा लिए!": {
+"en": false,
+"rate": null
+},
+"चलो {naam}, रंग वापस लाते हैं! पहले आसमान।": {
+"en": false,
+"rate": null
+},
+"आसमान blue है। पानी भी blue। Blue — मतलब नीला — blue!": {
+"en": false,
+"rate": null
+},
+"Cap blue। Whale blue। Blue, blue!": {
+"en": false,
+"rate": null
+},
+"पत्ता green है। और देखो — मैं भी green हूँ! Green — मतलब हरा — green!": {
+"en": false,
+"rate": null
+},
+"खीरा green, broccoli green। चिंटू! पत्ता blue है? नहीं! पत्ता green है!": {
+"en": false,
+"rate": null
+},
+"{naam}, green वाला balloon कौन-सा है? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! Balloon green है। Green!": {
+"en": false,
+"rate": null
+},
+"यह blue है। Green ढूँढो — हरा वाला!": {
+"en": false,
+"rate": null
+},
+"आसमान blue, पत्ते green। Blue! Green! कल चिंटू रात में कुछ करेगा… काला-काला!": {
+"en": false,
+"rate": null
+},
+"ठक ठक! एक नया दोस्त आया — panda! पर… इसके रंग कहाँ गए?": {
+"en": false,
+"rate": null
+},
+"चिंटू ने चुराए! चलो {naam}, panda को उसके रंग वापस दो!": {
+"en": false,
+"rate": null
+},
+"Panda के कान black हैं। Black — मतलब काला — black!": {
+"en": false,
+"rate": null
+},
+"टोपी black। Ball black। Black, black!": {
+"en": false,
+"rate": null
+},
+"Panda का पेट white है। White — मतलब सफ़ेद — white!": {
+"en": false,
+"rate": null
+},
+"दूध white, बादल white। चिंटू! कान white? नहीं! Panda के कान black हैं!": {
+"en": false,
+"rate": null
+},
+"{naam}, black वाला balloon कौन-सा है? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! Black!": {
+"en": false,
+"rate": null
+},
+"यह white है। Black ढूँढो — काला वाला!": {
+"en": false,
+"rate": null
+},
+"Panda black और white! Black! White! कल परी अपनी family से मिलाएगी!": {
+"en": false,
+"rate": null
+},
+"अरे! परी की family की photos गिर गईं! और चिंटू ने पापा का चश्मा पहना है!": {
+"en": false,
+"rate": null
+},
+"परी कहती है: मेरी family वापस लगाओ! {naam}, चलो मिलकर लगाते हैं।": {
+"en": false,
+"rate": null
+},
+"यह है परी की mother। Mother — मतलब mummy — mother!": {
+"en": false,
+"rate": null
+},
+"यह हैं father। Father — मतलब papa — father!": {
+"en": false,
+"rate": null
+},
+"Grandmother — मतलब दादी। Grandfather — मतलब दादा। Grandmother, grandfather!": {
+"en": false,
+"rate": null
+},
+"Brother — भैया। Sister — दीदी। चिंटू! तुम father हो? नहीं! यह father हैं!": {
+"en": false,
+"rate": null
+},
+"{naam}, परी की mother कौन-सी है? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! यह mother हैं। Mother!": {
+"en": false,
+"rate": null
+},
+"यह grandmother हैं। Mother ढूँढो — mummy!": {
+"en": false,
+"rate": null
+},
+"Mother, father, grandmother, grandfather, brother, sister! कल गोलू की drawing में कुछ गायब होगा!": {
+"en": false,
+"rate": null
+},
+"ओहो! गोलू ने चेहरा बनाया था। चिंटू ने सब मिटा दिया!": {
+"en": false,
+"rate": null
+},
+"{naam}, चलो चेहरा वापस बनाते हैं!": {
+"en": false,
+"rate": null
+},
+"पहले eyes। Eyes — मतलब आँखें — eyes! मिट्ठू की भी eyes!": {
+"en": false,
+"rate": null
+},
+"अब ears। Ears — मतलब कान — ears!": {
+"en": false,
+"rate": null
+},
+"यह nose। Nose — मतलब नाक — nose! Sniff sniff!": {
+"en": false,
+"rate": null
+},
+"और mouth — मतलब मुँह — mouth! चिंटू! Nose सिर पे? नहीं! Nose यहाँ है!": {
+"en": false,
+"rate": null
+},
+"{naam}, nose कौन-सी है? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! Nose! Sniff sniff!": {
+"en": false,
+"rate": null
+},
+"यह mouth है। Nose ढूँढो — नाक!": {
+"en": false,
+"rate": null
+},
+"Eyes, ears, nose, mouth! अब अपनी nose छुओ! कल दादी के घर मेहमान आएँगे!": {
+"en": false,
+"rate": null
+},
+"ठक ठक! दरवाज़े पे कौन है? दो परछाइयाँ!": {
+"en": false,
+"rate": null
+},
+"मेहमान आए! हर मेहमान को एक लड्डू। कितने लड्डू चाहिए, {naam}?": {
+"en": false,
+"rate": null
+},
+"परी — one। गोलू — one, two। Two! Two — मतलब दो — two!": {
+"en": false,
+"rate": null
+},
+"लड्डू: one, two — two! उँगलियाँ: two। आँखें भी two!": {
+"en": false,
+"rate": null
+},
+"चिंटू! One, two, three — three? मेहमान तो two हैं!": {
+"en": false,
+"rate": null
+},
+"{naam}, मेहमानों की plate कौन-सी है? Two लड्डू वाली tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! One, two — two लड्डू!": {
+"en": false,
+"rate": null
+},
+"इसमें one, two, three — three हैं। Two वाली ढूँढो — दो वाली!": {
+"en": false,
+"rate": null
+},
+"One, two — two! इसे लिखते हैं ऐसे: 2। ठक ठक ठक… कल तीन परछाइयाँ!": {
+"en": false,
+"rate": null
+},
+"ठक ठक ठक! आज तीन परछाइयाँ! कौन आया?": {
+"en": false,
+"rate": null
+},
+"मेरे पास two लड्डू हैं। क्या काफ़ी हैं? चलो गिनो, {naam}!": {
+"en": false,
+"rate": null
+},
+"परी — one। गोलू — two। दादी — three! Three — मतलब तीन — three!": {
+"en": false,
+"rate": null
+},
+"लड्डू: one, two, three — three! Auto के पहिये भी three!": {
+"en": false,
+"rate": null
+},
+"अरे! One, two… सिर्फ़ two? चिंटू ने खा लिया! Three चाहिए!": {
+"en": false,
+"rate": null
+},
+"{naam}, तीन मेहमान। Three लड्डू वाली plate tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! One, two, three — three!": {
+"en": false,
+"rate": null
+},
+"इसमें one, two — two हैं। Three ढूँढो — तीन वाली!": {
+"en": false,
+"rate": null
+},
+"One, two, three — three! लिखते हैं ऐसे: 3। कल दादी की रसोई में plate mix-up!": {
+"en": false,
+"rate": null
+},
+"अरे! दादी की plates उलटी-पुलटी! चिंटू juggling कर रहा है!": {
+"en": false,
+"rate": null
+},
+"दादी कहती हैं: परी को one, गोलू को two, दादी को three। {naam}, help करो!": {
+"en": false,
+"rate": null
+},
+"परी की plate: one लड्डू। One!": {
+"en": false,
+"rate": null
+},
+"गोलू: one, two — two! दादी: one, two, three — three!": {
+"en": false,
+"rate": null
+},
+"चिंटू! गोलू की plate में three? नहीं! गोलू को two चाहिए!": {
+"en": false,
+"rate": null
+},
+"{naam}, दादी को three चाहिए। Three लड्डू वाली plate tap करो!": {
+"en": false,
+"rate": null
+},
+"गिनो! Three ढूँढो — तीन वाली!": {
+"en": false,
+"rate": null
+},
+"One, two, three! सबकी plate सही! कल numbers की शक्ल देखेंगे!": {
+"en": false,
+"rate": null
+},
+"मैं postman मिट्ठू! तीन चिट्ठियाँ, तीन घर। कौन-सा घर किसका?": {
+"en": false,
+"rate": null
+},
+"घर का number देखो, {naam}, और चिट्ठी दो!": {
+"en": false,
+"rate": null
+},
+"यह one है। सीधी line — जैसे मोमबत्ती। One!": {
+"en": false,
+"rate": null
+},
+"यह two है। जैसे पानी में बतख। Two!": {
+"en": false,
+"rate": null
+},
+"यह three — दो गोल पेट! अरे चिंटू! उल्टा three? सीधा करो! Three!": {
+"en": false,
+"rate": null
+},
+"{naam}, गोलू का घर number two है। Two वाला घर tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! Two — बतख जैसा!": {
+"en": false,
+"rate": null
+},
+"यह three है। Two ढूँढो — बतख वाला!": {
+"en": false,
+"rate": null
+},
+"One, two, three! सारी चिट्ठियाँ पहुँच गईं! कल बारिश में numbers मिट जाएँगे…": {
+"en": false,
+"rate": null
+},
+"अरे! बारिश ने घर के numbers मिटा दिए!": {
+"en": false,
+"rate": null
+},
+"चलो, वापस लिखते हैं! पहले मैं दिखाता हूँ, फिर तुम, {naam}।": {
+"en": false,
+"rate": null
+},
+"One: हरे गोले से शुरू, ऊपर से नीचे। सीधी line। One!": {
+"en": false,
+"rate": null
+},
+"Two: ऊपर गोल घुमाओ, फिर नीचे, फिर सीधा। Two!": {
+"en": false,
+"rate": null
+},
+"Three: दो गोल पेट। चिंटू! उल्टा two? फिर से लिखो!": {
+"en": false,
+"rate": null
+},
+"{naam}, सही two कौन-सा है? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! सही two!": {
+"en": false,
+"rate": null
+},
+"यह उल्टा है। सही two ढूँढो — बतख जैसा!": {
+"en": false,
+"rate": null
+},
+"One, two, three वापस! अब तुम्हारी बारी — उँगली से लिखो!": {
+"en": false,
+"rate": null
+},
+"श्श… सुनो! म्म्म्म… यह आवाज़ कहाँ से आ रही है?": {
+"en": false,
+"rate": null
+},
+"यह जादू का डिब्बा है! भूखा है — सिर्फ़ mm वाली चीज़ें खाता है। चलो खिलाते हैं, {naam}!": {
+"en": false,
+"rate": null
+},
+"यह जादू का डिब्बा है! भूखा है — सिर्फ़": {
+"en": false,
+"rate": null
+},
+"वाली चीज़ें खाता है। चलो खिलाते हैं, {naam}!": {
+"en": false,
+"rate": null
+},
+"Mango! Mmm-ango। शुरू में mm। देखो — m, mango जैसा! mm!": {
+"en": false,
+"rate": null
+},
+"Mango!": {
+"en": false,
+"rate": null
+},
+"Mmm-ango।": {
+"en": false,
+"rate": null
+},
+"शुरू में": {
+"en": false,
+"rate": null
+},
+"। देखो —": {
+"en": false,
+"rate": null
+},
+"mango जैसा!": {
+"en": false,
+"rate": null
+},
+"Milk — mm। Mobile — mm!": {
+"en": false,
+"rate": null
+},
+"Milk —": {
+"en": false,
+"rate": null
+},
+"Mobile —": {
+"en": false,
+"rate": null
+},
+"चिंटू! Banana… b है! mm नहीं!": {
+"en": false,
+"rate": null
+},
+"चिंटू! Banana…": {
+"en": false,
+"rate": null
+},
+"b": {
+"en": true,
+"rate": 0.7
+},
+"है!": {
+"en": false,
+"rate": null
+},
+"सुनो: mm। {naam}, डिब्बे को क्या दो? Tap करो!": {
+"en": false,
+"rate": null
+},
+"। {naam}, डिब्बे को क्या दो? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! Mmm-ilk! mm!": {
+"en": false,
+"rate": null
+},
+"Mmm-ilk!": {
+"en": false,
+"rate": null
+},
+"Banana — b से। mm वाली ढूँढो!": {
+"en": false,
+"rate": null
+},
+"Banana —": {
+"en": false,
+"rate": null
+},
+"से।": {
+"en": false,
+"rate": null
+},
+"वाली ढूँढो!": {
+"en": false,
+"rate": null
+},
+"आज की आवाज़: mm — m! Mango, milk, mobile! कल यह डिब्बा क्या खाएगा? आ… आ…": {
+"en": false,
+"rate": null
+},
+"आज की आवाज़:": {
+"en": false,
+"rate": null
+},
+"— m!": {
+"en": false,
+"rate": null
+},
+"Mango, milk, mobile!": {
+"en": false,
+"rate": null
+},
+"कल यह डिब्बा क्या खाएगा? आ… आ…": {
+"en": false,
+"rate": null
+},
+"आ! आ! डिब्बे को हिचकी आ रही है!": {
+"en": false,
+"rate": null
+},
+"हिचकी तब रुकेगी जब उसे ah वाली चीज़ मिलेगी। {naam}, help करो!": {
+"en": false,
+"rate": null
+},
+"हिचकी तब रुकेगी जब उसे": {
+"en": false,
+"rate": null
+},
+"वाली चीज़ मिलेगी। {naam}, help करो!": {
+"en": false,
+"rate": null
+},
+"Apple! Aa-pple। शुरू में ah। देखो — a, apple जैसा! ah!": {
+"en": false,
+"rate": null
+},
+"Apple!": {
+"en": false,
+"rate": null
+},
+"Aa-pple।": {
+"en": false,
+"rate": null
+},
+"apple जैसा!": {
+"en": false,
+"rate": null
+},
+"Ant — ah। Arrow — ah!": {
+"en": false,
+"rate": null
+},
+"Ant —": {
+"en": false,
+"rate": null
+},
+"Arrow —": {
+"en": false,
+"rate": null
+},
+"चिंटू! Bee… b है! ah नहीं!": {
+"en": false,
+"rate": null
+},
+"चिंटू! Bee…": {
+"en": false,
+"rate": null
+},
+"सुनो: ah। {naam}, डिब्बे को क्या दो? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! Aa-nt! ah!": {
+"en": false,
+"rate": null
+},
+"Aa-nt!": {
+"en": false,
+"rate": null
+},
+"Bee — b से। ah वाली ढूँढो!": {
+"en": false,
+"rate": null
+},
+"Bee —": {
+"en": false,
+"rate": null
+},
+"आज की आवाज़: ah — a! Apple, ant, arrow! कल डिब्बे के दो मुँह होंगे!": {
+"en": false,
+"rate": null
+},
+"— a!": {
+"en": false,
+"rate": null
+},
+"Apple, ant, arrow!": {
+"en": false,
+"rate": null
+},
+"कल डिब्बे के दो मुँह होंगे!": {
+"en": false,
+"rate": null
+},
+"ट-ट-ट-ट… यह डिब्बा घड़ी बन गया!": {
+"en": false,
+"rate": null
+},
+"घड़ी रुकेगी जब उसे tuh वाली चीज़ मिलेगी। {naam}, चलो!": {
+"en": false,
+"rate": null
+},
+"घड़ी रुकेगी जब उसे": {
+"en": false,
+"rate": null
+},
+"वाली चीज़ मिलेगी। {naam}, चलो!": {
+"en": false,
+"rate": null
+},
+"Tomato! T-t-tomato। शुरू में tuh। देखो — t, tomato जैसा! tuh!": {
+"en": false,
+"rate": null
+},
+"Tomato!": {
+"en": false,
+"rate": null
+},
+"T-t-tomato।": {
+"en": false,
+"rate": null
+},
+"tomato जैसा!": {
+"en": false,
+"rate": null
+},
+"Tiger — tuh। Teddy — tuh!": {
+"en": false,
+"rate": null
+},
+"Tiger —": {
+"en": false,
+"rate": null
+},
+"Teddy —": {
+"en": false,
+"rate": null
+},
+"चिंटू! Potato… puh है! tuh नहीं!": {
+"en": false,
+"rate": null
+},
+"चिंटू! Potato…": {
+"en": false,
+"rate": null
+},
+"puh": {
+"en": true,
+"rate": 0.7
+},
+"सुनो: tuh। {naam}, डिब्बे को क्या दो? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! T-tomato! tuh!": {
+"en": false,
+"rate": null
+},
+"T-tomato!": {
+"en": false,
+"rate": null
+},
+"Potato — puh से। tuh वाली ढूँढो!": {
+"en": false,
+"rate": null
+},
+"Potato —": {
+"en": false,
+"rate": null
+},
+"आज की आवाज़: tuh — t! Tomato, tiger, teddy! कल डिब्बे के तीन मुँह!": {
+"en": false,
+"rate": null
+},
+"— t!": {
+"en": false,
+"rate": null
+},
+"Tomato, tiger, teddy!": {
+"en": false,
+"rate": null
+},
+"कल डिब्बे के तीन मुँह!": {
+"en": false,
+"rate": null
+},
+"ड-ड-ड-ड! डिब्बा ढोल बजा रहा है!": {
+"en": false,
+"rate": null
+},
+"उसे duh वाली चीज़ चाहिए। {naam}, ढूँढो!": {
+"en": false,
+"rate": null
+},
+"उसे": {
+"en": false,
+"rate": null
+},
+"वाली चीज़ चाहिए। {naam}, ढूँढो!": {
+"en": false,
+"rate": null
+},
+"Drum! D-d-drum। शुरू में duh। देखो — d, drum जैसा! duh!": {
+"en": false,
+"rate": null
+},
+"Drum!": {
+"en": false,
+"rate": null
+},
+"D-d-drum।": {
+"en": false,
+"rate": null
+},
+"drum जैसा!": {
+"en": false,
+"rate": null
+},
+"Duck — duh। Door — duh!": {
+"en": false,
+"rate": null
+},
+"Duck —": {
+"en": false,
+"rate": null
+},
+"Door —": {
+"en": false,
+"rate": null
+},
+"चिंटू! Hen… h है! duh नहीं!": {
+"en": false,
+"rate": null
+},
+"चिंटू! Hen…": {
+"en": false,
+"rate": null
+},
+"h": {
+"en": true,
+"rate": 0.7
+},
+"सुनो: duh। {naam}, डिब्बे को क्या दो? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! D-duck! duh!": {
+"en": false,
+"rate": null
+},
+"D-duck!": {
+"en": false,
+"rate": null
+},
+"Hen — h से। duh वाली ढूँढो!": {
+"en": false,
+"rate": null
+},
+"Hen —": {
+"en": false,
+"rate": null
+},
+"आज की आवाज़: duh — d! Drum, duck, door! कल डिब्बा हैरान होगा… ओ!": {
+"en": false,
+"rate": null
+},
+"— d!": {
+"en": false,
+"rate": null
+},
+"Drum, duck, door!": {
+"en": false,
+"rate": null
+},
+"कल डिब्बा हैरान होगा… ओ!": {
+"en": false,
+"rate": null
+},
+"ओ! ओ! डिब्बा हैरान है! क्या देखा?": {
+"en": false,
+"rate": null
+},
+"उसे aw वाली चीज़ चाहिए। {naam}, चलो!": {
+"en": false,
+"rate": null
+},
+"वाली चीज़ चाहिए। {naam}, चलो!": {
+"en": false,
+"rate": null
+},
+"Octopus! O-ctopus। शुरू में aw। देखो — o, octopus जैसा! aw!": {
+"en": false,
+"rate": null
+},
+"Octopus!": {
+"en": false,
+"rate": null
+},
+"O-ctopus।": {
+"en": false,
+"rate": null
+},
+"octopus जैसा!": {
+"en": false,
+"rate": null
+},
+"Otter — aw। Ox — aw!": {
+"en": false,
+"rate": null
+},
+"Otter —": {
+"en": false,
+"rate": null
+},
+"Ox —": {
+"en": false,
+"rate": null
+},
+"चिंटू! Fish… f है! aw नहीं!": {
+"en": false,
+"rate": null
+},
+"चिंटू! Fish…": {
+"en": false,
+"rate": null
+},
+"f": {
+"en": true,
+"rate": 0.7
+},
+"सुनो: aw। {naam}, डिब्बे को क्या दो? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! O-ctopus! aw!": {
+"en": false,
+"rate": null
+},
+"O-ctopus!": {
+"en": false,
+"rate": null
+},
+"Fish — f से। aw वाली ढूँढो!": {
+"en": false,
+"rate": null
+},
+"Fish —": {
+"en": false,
+"rate": null
+},
+"आज की आवाज़: aw — o! Octopus, otter, ox! कल डिब्बा gargle करेगा… ग-ग-ग!": {
+"en": false,
+"rate": null
+},
+"— o!": {
+"en": false,
+"rate": null
+},
+"Octopus, otter, ox!": {
+"en": false,
+"rate": null
+},
+"कल डिब्बा gargle करेगा… ग-ग-ग!": {
+"en": false,
+"rate": null
+},
+"ग-ग-ग-ग! डिब्बा gargle कर रहा है!": {
+"en": false,
+"rate": null
+},
+"उसे guh वाली चीज़ चाहिए। {naam}, ढूँढो!": {
+"en": false,
+"rate": null
+},
+"Goat! G-g-goat। शुरू में guh। देखो — g, goat जैसा! guh!": {
+"en": false,
+"rate": null
+},
+"Goat!": {
+"en": false,
+"rate": null
+},
+"G-g-goat।": {
+"en": false,
+"rate": null
+},
+"goat जैसा!": {
+"en": false,
+"rate": null
+},
+"Gift — guh। Grapes — guh!": {
+"en": false,
+"rate": null
+},
+"Gift —": {
+"en": false,
+"rate": null
+},
+"Grapes —": {
+"en": false,
+"rate": null
+},
+"चिंटू! Cow… c है! guh नहीं!": {
+"en": false,
+"rate": null
+},
+"चिंटू! Cow…": {
+"en": false,
+"rate": null
+},
+"c": {
+"en": true,
+"rate": 0.7
+},
+"सुनो: guh। {naam}, डिब्बे को क्या दो? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! G-goat! guh!": {
+"en": false,
+"rate": null
+},
+"G-goat!": {
+"en": false,
+"rate": null
+},
+"Cow — c से। guh वाली ढूँढो!": {
+"en": false,
+"rate": null
+},
+"Cow —": {
+"en": false,
+"rate": null
+},
+"आज की आवाज़: guh — g! Goat, gift, grapes! शाबाश!": {
+"en": false,
+"rate": null
+},
+"— g!": {
+"en": false,
+"rate": null
+},
+"Goat, gift, grapes! शाबाश!": {
+"en": false,
+"rate": null
+},
+"अरे! डिब्बे के दो मुँह! एक बोलता mm, एक बोलता ah!": {
+"en": false,
+"rate": null
+},
+"अरे! डिब्बे के दो मुँह! एक बोलता": {
+"en": false,
+"rate": null
+},
+", एक बोलता": {
+"en": false,
+"rate": null
+},
+"हर चीज़ सही मुँह में। {naam}, चलो खिलाते हैं!": {
+"en": false,
+"rate": null
+},
+"Mango — mm। M वाले मुँह में!": {
+"en": false,
+"rate": null
+},
+"Mango —": {
+"en": false,
+"rate": null
+},
+"। M वाले मुँह में!": {
+"en": false,
+"rate": null
+},
+"Apple — ah। A वाले मुँह में!": {
+"en": false,
+"rate": null
+},
+"Apple —": {
+"en": false,
+"rate": null
+},
+"। A वाले मुँह में!": {
+"en": false,
+"rate": null
+},
+"चिंटू! Mango ah है? नहीं! Mmm-ango — mm!": {
+"en": false,
+"rate": null
+},
+"चिंटू! Mango": {
+"en": false,
+"rate": null
+},
+"है? नहीं! Mmm-ango —": {
+"en": false,
+"rate": null
+},
+"सुनो: ah। {naam}, कौन-सा मुँह बोलता है ah? Tap करो!": {
+"en": false,
+"rate": null
+},
+"। {naam}, कौन-सा मुँह बोलता है": {
+"en": false,
+"rate": null
+},
+"? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! a — ah!": {
+"en": false,
+"rate": null
+},
+"हाँ! a —": {
+"en": false,
+"rate": null
+},
+"यह m है — mm। ah वाला ढूँढो!": {
+"en": false,
+"rate": null
+},
+"यह m है —": {
+"en": false,
+"rate": null
+},
+"वाला ढूँढो!": {
+"en": false,
+"rate": null
+},
+"mm और ah! कल डिब्बा घड़ी की तरह बोलेगा… ट-ट-ट!": {
+"en": false,
+"rate": null
+},
+"! कल डिब्बा घड़ी की तरह बोलेगा… ट-ट-ट!": {
+"en": false,
+"rate": null
+},
+"अब तीन मुँह! mm, ah, tuh! कितना शोर!": {
+"en": false,
+"rate": null
+},
+"अब तीन मुँह!": {
+"en": false,
+"rate": null
+},
+"! कितना शोर!": {
+"en": false,
+"rate": null
+},
+"हर चीज़ सही मुँह में, {naam}!": {
+"en": false,
+"rate": null
+},
+"Mango — mm। M में!": {
+"en": false,
+"rate": null
+},
+"। M में!": {
+"en": false,
+"rate": null
+},
+"Apple — ah। Tomato — tuh!": {
+"en": false,
+"rate": null
+},
+"। Tomato —": {
+"en": false,
+"rate": null
+},
+"चिंटू! Tomato mm है? नहीं! T-tomato — tuh!": {
+"en": false,
+"rate": null
+},
+"चिंटू! Tomato": {
+"en": false,
+"rate": null
+},
+"है? नहीं! T-tomato —": {
+"en": false,
+"rate": null
+},
+"सुनो: tuh। {naam}, कौन-सा मुँह बोलता है tuh? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! t — tuh!": {
+"en": false,
+"rate": null
+},
+"हाँ! t —": {
+"en": false,
+"rate": null
+},
+"सुनो: tuh। T वाला ढूँढो!": {
+"en": false,
+"rate": null
+},
+"। T वाला ढूँढो!": {
+"en": false,
+"rate": null
+},
+"mm, ah, tuh! तुम आवाज़ों के राजा हो! कल डिब्बा ढोल बजाएगा!": {
+"en": false,
+"rate": null
+},
+"! तुम आवाज़ों के राजा हो! कल डिब्बा ढोल बजाएगा!": {
+"en": false,
+"rate": null
+},
+"देखो! परी को नई पतंग मिली!": {
+"en": false,
+"rate": null
+},
+"पतंग ऊपर, ऊपर! परी का चेहरा देखो — मुस्कुरा रहा है। परी खुश है!": {
+"en": false,
+"rate": null
+},
+"{naam}, खुश चेहरा ऐसा होता है। तुम भी मुस्कुराओ!": {
+"en": false,
+"rate": null
+},
+"अरे! डोर टूट गई! पतंग उड़ गई!": {
+"en": false,
+"rate": null
+},
+"अब परी उदास है। आँखों में आँसू। उदास चेहरा ऐसा होता है।": {
+"en": false,
+"rate": null
+},
+"{naam}, परी अब कैसी है? उदास वाला चेहरा tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ, परी उदास है।": {
+"en": false,
+"rate": null
+},
+"यह खुश चेहरा है। उदास वाला ढूँढो।": {
+"en": false,
+"rate": null
+},
+"दादी ने गले लगाया, और चिंटू पतंग ले आया! परी फिर से खुश! कल गोलू की गेंद खो जाएगी…": {
+"en": false,
+"rate": null
+},
+"गोलू की गेंद खो गई! कहाँ गई?": {
+"en": false,
+"rate": null
+},
+"गोलू उदास है। {naam}, जब उदास हो, तब क्या करें?": {
+"en": false,
+"rate": null
+},
+"गोलू ने मम्मी को बताया: \"मेरी गेंद खो गई, मैं उदास हूँ।\" बताना — पहला काम!": {
+"en": false,
+"rate": null
+},
+"मम्मी ने गले लगाया। और गोलू ने अपना teddy पकड़ा। गले लगना, अपना खिलौना — यह भी मदद करते हैं।": {
+"en": false,
+"rate": null
+},
+"अरे! गेंद तो चिंटू के पास है, पेड़ पे!": {
+"en": false,
+"rate": null
+},
+"{naam}, उदास हो तो क्या करें — किसी को बताएँ, या अकेले छुप जाएँ? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! किसी अपने को बताओ।": {
+"en": false,
+"rate": null
+},
+"अकेले छुपने से दिल और भारी होता है। बताने वाला ढूँढो।": {
+"en": false,
+"rate": null
+},
+"गेंद मिल गई! उदास हो तो — बताओ, गले लगो। कल एक बहुत ज़रूरी बात!": {
+"en": false,
+"rate": null
+},
+"परी के पास एक सुरक्षा शक्ति है। तुम्हारे पास भी है, {naam}!": {
+"en": false,
+"rate": null
+},
+"अगर कोई ऐसे छुए जो अच्छा न लगे — ज़ोर से बोलो: नहीं!": {
+"en": false,
+"rate": null
+},
+"वहाँ से चले जाओ। और मम्मी-पापा या किसी भरोसे वाले बड़े को ज़रूर बताओ।": {
+"en": false,
+"rate": null
+},
+"इसमें तुम्हारी कोई गलती नहीं होती। और ऐसे राज़ कभी नहीं रखते।": {
+"en": false,
+"rate": null
+},
+"{naam}, अगर कुछ अच्छा न लगे, तो क्या बोलोगे — \"नहीं!\" या चुप रहोगे? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! नहीं! फिर चले जाओ और बताओ।": {
+"en": false,
+"rate": null
+},
+"चुप नहीं रहना। \"नहीं!\" बोलो और बताओ।": {
+"en": false,
+"rate": null
+},
+"नहीं बोलो, चले जाओ, बताओ! यह है तुम्हारी सुरक्षा शक्ति!": {
+"en": false,
+"rate": null
+},
+"गोलू और परी कटोरियों का tower बना रहे हैं। ऊपर, ऊपर, ऊपर!": {
+"en": false,
+"rate": null
+},
+"बस एक और कटोरी, और tower पूरा!": {
+"en": false,
+"rate": null
+},
+"धड़ाम! चिंटू कूदा, और tower गिर गया!": {
+"en": false,
+"rate": null
+},
+"गोलू को गुस्सा आया। देखो — चेहरा लाल, मुट्ठी tight, साँस तेज़।": {
+"en": false,
+"rate": null
+},
+"गुस्सा ऐसा लगता है — अंदर गरम गरम। {naam}, कभी तुम्हें भी आता है?": {
+"en": false,
+"rate": null
+},
+"{naam}, गुस्से वाला चेहरा कौन-सा है? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ, यह गुस्सा है।": {
+"en": false,
+"rate": null
+},
+"गुस्से वाला ढूँढो — चेहरा लाल।": {
+"en": false,
+"rate": null
+},
+"गुस्सा आना ठीक है। पर फिर क्या करें? कल दादी एक जादू की बत्ती बताएँगी!": {
+"en": false,
+"rate": null
+},
+"धड़ाम! Tower फिर गिरा! गोलू की मुट्ठी tight!": {
+"en": false,
+"rate": null
+},
+"दादी बोलीं: \"गोलू, traffic light याद करो!\"": {
+"en": false,
+"rate": null
+},
+"पीली बत्ती: तीन लंबी साँस। अंदर… बाहर… {naam}, तुम भी!": {
+"en": false,
+"rate": null
+},
+"हरी बत्ती: बताओ क्या हुआ। \"मुझे गुस्सा आया क्योंकि tower गिर गया।\"": {
+"en": false,
+"rate": null
+},
+"{naam}, पहले कौन-सी बत्ती? Tap करो!": {
+"en": false,
+"rate": null
+},
+"हाँ! लाल — पहले रुको।": {
+"en": false,
+"rate": null
+},
+"पहले लाल बत्ती — रुको।": {
+"en": false,
+"rate": null
+},
+"चिंटू ने sorry बोला, और सबने मिलकर tower बनाया! लाल, पीला, हरा — रुको, साँस लो, बताओ!": {
+"en": false,
+"rate": null
+}
+}

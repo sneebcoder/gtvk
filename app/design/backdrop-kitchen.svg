@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 740" preserveAspectRatio="xMidYMid slice"><defs>
+<filter id="kitchen-rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="1" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="kitchen-grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="9" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.32  0 0 0 0 0.18  0 0 0 0.55 -0.18" result="g"/><feComposite in="g" in2="SourceGraphic" operator="in"/></filter>
+<filter id="kitchen-blotch" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.006" numOctaves="2" seed="2" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 1  0 0 0 0 0.95  0 0 0 0 0.85  0 0 0 0.9 -0.35" result="g"/><feComposite in="g" in2="SourceGraphic" operator="in"/></filter>
+<filter id="kitchen-soft"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="kitchen-softer"><feGaussianBlur stdDeviation="28"/></filter>
+<clipPath id="kitchen-all"><rect width="1600" height="740"/></clipPath>
+</defs><g clip-path="url(#kitchen-all)">
+<g filter="url(#kitchen-rough)"><rect x="-20" y="-20" width="1640" height="560" fill="#F5E4C0" stroke="#DCC193" stroke-width="4"/></g>
+<ellipse cx="800" cy="220" rx="620" ry="230" fill="#FFF6E2" opacity=".55" filter="url(#kitchen-softer)"/>
+<g filter="url(#kitchen-rough)"><rect x="-20" y="300" width="1640" height="150" fill="#FBF6EC" stroke="#DCCDB4" stroke-width="3"/></g>
+<g stroke="#E4D9C6" stroke-width="3" fill="none" filter="url(#kitchen-rough)"><path d="M-20 350H1620M-20 400H1620"/><path d="M40 300V450"/><path d="M120 300V450"/><path d="M200 300V450"/><path d="M280 300V450"/><path d="M360 300V450"/><path d="M440 300V450"/><path d="M520 300V450"/><path d="M600 300V450"/><path d="M680 300V450"/><path d="M760 300V450"/><path d="M840 300V450"/><path d="M920 300V450"/><path d="M1000 300V450"/><path d="M1080 300V450"/><path d="M1160 300V450"/><path d="M1240 300V450"/><path d="M1320 300V450"/><path d="M1400 300V450"/><path d="M1480 300V450"/><path d="M1560 300V450"/></g>
+<g filter="url(#kitchen-rough)">
+  <rect x="-20" y="440" width="1640" height="34" rx="6" fill="#B8A68E" stroke="#9C8A72" stroke-width="4"/>
+  <rect x="-20" y="474" width="1640" height="290" fill="#DDA96E" stroke="#C48B52" stroke-width="4"/>
+  <path d="M260 480V760M560 480V760M1040 480V760M1340 480V760" stroke="#C48B52" stroke-width="4"/>
+  <g fill="#C48B52"><rect x="225" y="560" width="10" height="40" rx="5"/><rect x="585" y="560" width="10" height="40" rx="5"/><rect x="1005" y="560" width="10" height="40" rx="5"/><rect x="1365" y="560" width="10" height="40" rx="5"/></g>
+</g>
+<path d="M-20 486H1620" stroke="#8E6A42" stroke-width="20" opacity=".2" filter="url(#kitchen-soft)"/>
+<g filter="url(#kitchen-rough)">
+  <rect x="110" y="404" width="300" height="40" rx="10" fill="#7E8A94" stroke="#66717A" stroke-width="4"/>
+  <ellipse cx="185" cy="406" rx="46" ry="10" fill="#4C555C"/><ellipse cx="335" cy="406" rx="46" ry="10" fill="#4C555C"/>
+  <path d="M290 404V340Q290 318 312 318H360Q382 318 382 340V404Z" fill="#C9D2D8" stroke="#9AA6AE" stroke-width="4"/>
+  <path d="M300 318Q336 296 372 318" fill="#B5BFC6" stroke="#9AA6AE" stroke-width="4"/>
+  <rect x="330" y="282" width="12" height="20" rx="4" fill="#4C555C"/>
+  <path d="M382 336H432" stroke="#4C555C" stroke-width="10" stroke-linecap="round"/>
+</g>
+<g filter="url(#kitchen-rough)">
+  <rect x="1060" y="140" width="420" height="16" rx="6" fill="#B98552" stroke="#996A3E" stroke-width="4"/>
+  <path d="M1100 140V70Q1100 58 1112 58H1158Q1170 58 1170 70V140Z" fill="#D3DADF" stroke="#9AA6AE" stroke-width="4"/>
+  <path d="M1200 140V84Q1200 72 1212 72H1268Q1280 72 1280 84V140Z" fill="#D3DADF" stroke="#9AA6AE" stroke-width="4"/>
+  <path d="M1310 140V64Q1310 52 1322 52H1360Q1372 52 1372 64V140Z" fill="#E9C27A" stroke="#C99E52" stroke-width="4"/>
+  <path d="M1400 140V96Q1400 84 1412 84H1450Q1462 84 1462 96V140Z" fill="#E59B6E" stroke="#B76A43" stroke-width="4"/>
+  <rect x="1060" y="250" width="420" height="16" rx="6" fill="#B98552" stroke="#996A3E" stroke-width="4"/>
+  <circle cx="1130" cy="214" r="34" fill="#D3DADF" stroke="#9AA6AE" stroke-width="4"/><circle cx="1130" cy="214" r="18" fill="#E7ECEF"/>
+  <path d="M1210 250V198Q1210 186 1222 186H1270Q1282 186 1282 198V250Z" fill="#F2B3A8" stroke="#D9908A" stroke-width="4"/>
+  <path d="M1320 250V206Q1320 194 1332 194H1372Q1384 194 1384 206V250Z" fill="#A9CF80" stroke="#8FB865" stroke-width="4"/>
+</g>
+<g filter="url(#kitchen-rough)" stroke="#8A949B" stroke-width="5" stroke-linecap="round" fill="none">
+  <path d="M640 60H900"/><path d="M680 60V180"/><path d="M760 60V170"/><path d="M840 60V190"/>
+</g>
+<g filter="url(#kitchen-rough)" fill="#C9D2D8" stroke="#9AA6AE" stroke-width="4">
+  <ellipse cx="680" cy="194" rx="22" ry="16"/><path d="M748 170H772L768 210H752Z"/><circle cx="840" cy="204" r="16"/>
+</g>
+<g filter="url(#kitchen-rough)">
+  <rect x="460" y="70" width="130" height="170" rx="10" fill="#FFFDF7" stroke="#CDB28A" stroke-width="5"/>
+  <rect x="474" y="84" width="102" height="142" rx="6" fill="#BFE0F0"/>
+  <path d="M525 84V226M474 155H576" stroke="#FFFDF7" stroke-width="10"/>
+</g>
+<g stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".7" filter="url(#kitchen-rough)"><path d="M488 130L516 104"/><path d="M536 208L564 182"/></g>
+<rect width="1600" height="740" fill="#000" filter="url(#kitchen-grain)" opacity=".55"/><rect width="1600" height="740" fill="#000" filter="url(#kitchen-blotch)" opacity=".18" style="mix-blend-mode:soft-light"/></g></svg>
